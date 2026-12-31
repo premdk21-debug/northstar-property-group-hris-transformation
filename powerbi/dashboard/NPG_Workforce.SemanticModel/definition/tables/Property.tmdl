@@ -1,0 +1,91 @@
+table Property
+	lineageTag: 00036497-3d77-584d-a1a7-959d200fa731
+
+	/// Number of fictional NPG properties.
+	measure Properties = COUNTROWS ( Property )
+		formatString: #,##0
+		lineageTag: e7dbdafe-b652-55c5-8deb-e119021f2377
+
+	/// Total property units.
+	measure 'Total Units' = SUM ( Property[Units] )
+		formatString: #,##0
+		lineageTag: ed0119e9-9d61-51b3-805e-ae63e0e32529
+
+	column 'Property ID'
+		dataType: string
+		isHidden
+		isKey
+		lineageTag: 0c50e87e-8a96-55b1-abdb-8307ff308b8b
+		summarizeBy: none
+		sourceColumn: Property ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Property
+		dataType: string
+		lineageTag: 90a3440b-9696-554a-86e5-bd84652d50e5
+		summarizeBy: none
+		sourceColumn: Property
+
+		annotation SummarizationSetBy = Automatic
+
+	column City
+		dataType: string
+		lineageTag: f6ae32ed-0d5c-5f95-88f0-f678d99f5d21
+		summarizeBy: none
+		sourceColumn: City
+
+		annotation SummarizationSetBy = Automatic
+
+	column State
+		dataType: string
+		lineageTag: 1771a2dd-3b2b-57f0-8061-7f212608030d
+		dataCategory: StateOrProvince
+		summarizeBy: none
+		sourceColumn: State
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: 68827c4b-41ad-5c5a-a084-8988828d5b76
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Property Type'
+		dataType: string
+		lineageTag: fbd38fa1-e621-5115-9d5b-ba509d80b4ef
+		summarizeBy: none
+		sourceColumn: Property Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Site Role'
+		dataType: string
+		lineageTag: 0d984694-38e2-5a00-8137-bdd3198fc84c
+		summarizeBy: none
+		sourceColumn: Site Role
+
+		annotation SummarizationSetBy = Automatic
+
+	column Units
+		dataType: int64
+		formatString: #,##0
+		lineageTag: 429a5360-43ba-5667-96aa-e3cb2fbee266
+		summarizeBy: none
+		sourceColumn: Units
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Property = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(Server, Database),
+					Result = Source{[Schema = "rpt", Item = "Property"]}[Data]
+				in
+					Result
+
+	annotation PBI_ResultType = Table

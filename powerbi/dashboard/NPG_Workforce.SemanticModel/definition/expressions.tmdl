@@ -1,0 +1,9 @@
+expression Server = "localhost" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 21265b30-1c46-5ba1-905a-ff6565464267
+
+	annotation PBI_ResultType = Text
+
+expression Database = "NPG_HRIS" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 09be276a-59ef-59a6-b3e6-9b9d6f5f3212
+
+	annotation PBI_ResultType = Text

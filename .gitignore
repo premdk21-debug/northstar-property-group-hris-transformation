@@ -3,3 +3,5 @@ __pycache__/
 .env
 data/raw/
 .DS_Store
+**/.pbi/cache.abf
+**/.pbi/localSettings.json

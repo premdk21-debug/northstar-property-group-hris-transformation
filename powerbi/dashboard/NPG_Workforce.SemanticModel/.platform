@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "NPG_Workforce"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d72ce1e2-a125-5a0a-8d3f-d0089a85d7d0"
+  }
+}

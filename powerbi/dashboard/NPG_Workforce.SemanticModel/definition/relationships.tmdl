@@ -1,0 +1,19 @@
+relationship f99f3697-107f-5306-a479-bcab2938593d
+	fromColumn: Employee.'Property ID'
+	toColumn: Property.'Property ID'
+
+relationship 9de184a6-a20d-549e-991c-00bd6fe5b618
+	fromColumn: Employee.'Job ID'
+	toColumn: Job.'Job ID'
+
+relationship 174acbb1-2336-588c-bc3a-a4bc19b2aef5
+	fromColumn: Movement.'Property ID'
+	toColumn: Property.'Property ID'
+
+relationship c939aa8f-80c7-5da1-8092-c1b9fdc829c6
+	fromColumn: Movement.'Job ID'
+	toColumn: Job.'Job ID'
+
+relationship 5b67a8f5-32a8-55b8-9835-2dd33b997a30
+	fromColumn: Movement.Date
+	toColumn: Calendar.Date

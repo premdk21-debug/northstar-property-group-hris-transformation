@@ -72,13 +72,18 @@ CREATE OR ALTER VIEW rpt.Movement AS
 SELECT  l.history_id                 AS [Movement ID],
         l.employee_id                AS [Employee ID],
         l.property_id                AS [Property ID],
-        COALESCE(l.job_id, e.job_id) AS [Job ID],
+        COALESCE(l.job_id, j.old_job_id, e.job_id) AS [Job ID],   -- the job held at the time
         l.effective_date             AS [Date],
         l.event_type                 AS [Movement],
         t.termination_type           AS [Leaving Reason]
 FROM dbo.EMPLOYEE_LIFECYCLE_TRANSACTION AS l
 JOIN dbo.NPG_EMPLOYEE AS e ON e.employee_id = l.employee_id
-LEFT JOIN dbo.NPG_TERMINATION AS t ON t.employee_id = l.employee_id AND l.event_type = 'Termination';
+LEFT JOIN dbo.NPG_TERMINATION AS t ON t.employee_id = l.employee_id AND l.event_type = 'Termination'
+OUTER APPLY (SELECT TOP (1) h.old_job_id                       -- an earlier event keeps the earlier job
+             FROM dbo.EMPLOYEE_TRANSFER_HISTORY AS h
+             WHERE h.employee_id = l.employee_id AND h.approval_status = 'Approved'
+               AND h.old_job_id IS NOT NULL AND h.transfer_date >= l.effective_date
+             ORDER BY h.transfer_date) AS j;
 GO
 
 /* Check: every row should say OK. Movement is 18,702 once Jordan's transfer has run. */

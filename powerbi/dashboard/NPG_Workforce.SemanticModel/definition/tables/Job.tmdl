@@ -1,0 +1,39 @@
+table Job
+	lineageTag: 6b127395-cda8-58cd-ba2d-6b062bf26409
+
+	column 'Job ID'
+		dataType: string
+		isHidden
+		isKey
+		lineageTag: 29de20ef-eb2b-55e9-994f-79559119990d
+		summarizeBy: none
+		sourceColumn: Job ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Job Title'
+		dataType: string
+		lineageTag: 2e768af2-8ba8-59ed-8605-48ccbeeb3b1d
+		summarizeBy: none
+		sourceColumn: Job Title
+
+		annotation SummarizationSetBy = Automatic
+
+	column Department
+		dataType: string
+		lineageTag: b113e6cb-643b-560b-b93c-98c0ae09e1c2
+		summarizeBy: none
+		sourceColumn: Department
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Job = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(Server, Database),
+					Result = Source{[Schema = "rpt", Item = "Job"]}[Data]
+				in
+					Result
+
+	annotation PBI_ResultType = Table

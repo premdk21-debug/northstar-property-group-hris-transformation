@@ -1,0 +1,117 @@
+table Employee
+	lineageTag: 817a8b50-d711-5072-a645-263dc53fb840
+
+	/// Current employees: active plus on leave. Leavers are not counted.
+	measure Headcount = CALCULATE ( COUNTROWS ( Employee ), KEEPFILTERS ( Employee[Status] <> "Terminated" ) )
+		formatString: #,##0
+		lineageTag: 048b1b13-5351-5586-9cc5-a49467345b8b
+
+	/// Current employees who are on leave.
+	measure 'On Leave' = CALCULATE ( COUNTROWS ( Employee ), KEEPFILTERS ( Employee[Status] = "Leave" ) )
+		formatString: #,##0
+		lineageTag: cb3b0c9c-8ae9-5424-8801-5b3957e960a2
+
+	/// Employees on the last day of the period shown.
+	measure 'Headcount Over Time' =
+			VAR LastDay = MAX ( Calendar[Date] )
+			RETURN
+				CALCULATE (
+					COUNTROWS ( Employee ),
+					Employee[Hire Date] <= LastDay,
+					ISBLANK ( Employee[Termination Date] ) || Employee[Termination Date] > LastDay
+				)
+		formatString: #,##0
+		lineageTag: 529d3c21-047e-5b5c-9fca-27f9d27b784d
+
+	/// Employees on the day before the period starts.
+	measure 'Opening Headcount' =
+			VAR DayBefore = MIN ( Calendar[Date] ) - 1
+			RETURN
+				CALCULATE (
+					COUNTROWS ( Employee ),
+					Employee[Hire Date] <= DayBefore,
+					ISBLANK ( Employee[Termination Date] ) || Employee[Termination Date] > DayBefore
+				)
+		formatString: #,##0
+		lineageTag: e0520aab-8b13-5165-872d-fb4a7345113e
+
+	/// Average of opening and closing headcount.
+	measure 'Average Headcount' = DIVIDE ( [Opening Headcount] + [Headcount Over Time], 2 )
+		formatString: #,##0
+		lineageTag: 08310209-9ee6-572e-9012-d789c10465a8
+
+	/// Employees for every 100 property units.
+	measure 'Staff per 100 Units' = DIVIDE ( [Headcount], [Total Units] ) * 100
+		formatString: 0.0
+		lineageTag: 11cef42b-a393-530a-9bac-08605fafead3
+
+	column 'Employee ID'
+		dataType: string
+		lineageTag: 33489301-7de9-5e70-ba54-95c7432df803
+		summarizeBy: none
+		sourceColumn: Employee ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Property ID'
+		dataType: string
+		isHidden
+		lineageTag: b458261d-07de-55ea-b207-50dbd9f40641
+		summarizeBy: none
+		sourceColumn: Property ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Job ID'
+		dataType: string
+		isHidden
+		lineageTag: 7bd766e0-1055-5f5b-ade0-5dc3e0cd0603
+		summarizeBy: none
+		sourceColumn: Job ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Status
+		dataType: string
+		lineageTag: f97fa1f9-812b-56c7-bde7-bb6fd786f07a
+		summarizeBy: none
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Hire Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 84a01229-5120-5db5-aa2e-80dd0ade5c22
+		summarizeBy: none
+		sourceColumn: Hire Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Termination Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 4dea3276-64ac-5958-a423-663c921c1c58
+		summarizeBy: none
+		sourceColumn: Termination Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Tenure Band'
+		dataType: string
+		lineageTag: 50504437-163b-504b-81e8-770c5dc79cde
+		summarizeBy: none
+		sourceColumn: Tenure Band
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Employee = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(Server, Database),
+					Result = Source{[Schema = "rpt", Item = "Employee"]}[Data]
+				in
+					Result
+
+	annotation PBI_ResultType = Table

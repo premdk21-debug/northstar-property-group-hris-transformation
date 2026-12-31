@@ -1,0 +1,69 @@
+table Calendar
+	lineageTag: cb4251f8-bdcc-5925-b6c3-e963a85e8513
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		lineageTag: 18cb6006-1048-5835-b7d6-a8f38ca049b2
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 162f86f7-a274-573a-9211-eaf5f2b363b8
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter
+		dataType: string
+		lineageTag: c11dc3f4-c326-5760-9fbd-2205c110b031
+		summarizeBy: none
+		sourceColumn: Quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Number'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d83735d9-37fc-5a55-9675-0beb3ed0be63
+		summarizeBy: none
+		sourceColumn: Month Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month
+		dataType: string
+		lineageTag: 0e385e99-26ef-5159-baf6-8624dd79ac00
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: 'Month Number'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Start'
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: 5ad0b6f5-dd75-5dbf-a625-ff092e293456
+		summarizeBy: none
+		sourceColumn: Month Start
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Calendar = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(Server, Database),
+					Result = Source{[Schema = "rpt", Item = "Calendar"]}[Data]
+				in
+					Result
+
+	annotation PBI_ResultType = Table

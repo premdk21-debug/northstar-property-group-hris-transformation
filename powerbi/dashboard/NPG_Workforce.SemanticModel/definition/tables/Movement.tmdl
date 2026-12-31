@@ -1,0 +1,108 @@
+table Movement
+	lineageTag: 555fb21d-b5e4-5594-9265-b740359cabb4
+
+	/// New employees.
+	measure Hires = CALCULATE ( COUNTROWS ( Movement ), KEEPFILTERS ( Movement[Movement] = "Initial Hire" ) )
+		formatString: #,##0
+		lineageTag: 7dd3fe25-e3a0-555f-a361-4399c31305c5
+
+	/// Employees who left.
+	measure Leavers = CALCULATE ( COUNTROWS ( Movement ), KEEPFILTERS ( Movement[Movement] = "Termination" ) )
+		formatString: #,##0
+		lineageTag: 31765397-6980-5d62-8fc6-945ad9d13da4
+
+	/// Approved transfers, counted at the receiving property.
+	measure Transfers = CALCULATE ( COUNTROWS ( Movement ), KEEPFILTERS ( Movement[Movement] = "Approved Transfer" ) )
+		formatString: #,##0
+		lineageTag: 04b954d7-e528-5171-84cb-1f4c16a51783
+
+	/// Recorded promotions.
+	measure Promotions = CALCULATE ( COUNTROWS ( Movement ), KEEPFILTERS ( Movement[Movement] = "Promotion" ) )
+		formatString: #,##0
+		lineageTag: 9ea42620-c6a7-572b-add3-ef774ac1683b
+
+	/// Leavers divided by average headcount for the period.
+	measure 'Turnover Rate' = DIVIDE ( [Leavers], [Average Headcount] )
+		formatString: 0.00%
+		lineageTag: ba087c05-7db9-5b7e-b4fe-a1fe536a9a80
+
+	/// New employees in 2026.
+	measure 'Hires 2026' = CALCULATE ( [Hires], Calendar[Year] = 2026 )
+		formatString: #,##0
+		lineageTag: e19d1491-4b42-5999-9f6c-4a6c4199a89b
+
+	/// Turnover for 2026.
+	measure 'Turnover 2026' = CALCULATE ( [Turnover Rate], Calendar[Year] = 2026 )
+		formatString: 0.00%
+		lineageTag: f2493349-cca4-555e-90b7-b60a5efe54f4
+
+	column 'Movement ID'
+		dataType: string
+		isHidden
+		lineageTag: 537f2834-4d0a-5c94-afeb-542d6e98ec42
+		summarizeBy: none
+		sourceColumn: Movement ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Employee ID'
+		dataType: string
+		lineageTag: b97e794d-7121-5828-a414-4dc1e4016953
+		summarizeBy: none
+		sourceColumn: Employee ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Property ID'
+		dataType: string
+		isHidden
+		lineageTag: d0351727-e916-5107-b751-b243494f3265
+		summarizeBy: none
+		sourceColumn: Property ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Job ID'
+		dataType: string
+		isHidden
+		lineageTag: 68e7bc8b-c4e1-5283-86a5-6adf298d86ba
+		summarizeBy: none
+		sourceColumn: Job ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 767df124-03e2-5269-b77b-443dddfdea08
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column Movement
+		dataType: string
+		lineageTag: 17eaf16b-6148-53d4-bc52-b60a7b246275
+		summarizeBy: none
+		sourceColumn: Movement
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Leaving Reason'
+		dataType: string
+		lineageTag: 2fd7f791-b763-588b-80bf-7b31d742a094
+		summarizeBy: none
+		sourceColumn: Leaving Reason
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Movement = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(Server, Database),
+					Result = Source{[Schema = "rpt", Item = "Movement"]}[Data]
+				in
+					Result
+
+	annotation PBI_ResultType = Table
