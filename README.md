@@ -61,7 +61,7 @@ SQL Server 2025, Python, REST and JSON, Postman, Power BI, Git and GitHub.
 | `database/workflow` | Transfer request, approval and update |
 | `database/reporting` | Views used by Power BI |
 | `integrations/` | Simulated payroll API, sample request and Postman tests |
-| `powerbi/dashboard` | Power BI project: open `NPG_Workforce.pbip` |
+| `powerbi/` | Dashboard: open `NPG_Workforce_Dashboard.pbit`. The same report is in `dashboard/` as readable text files |
 | `python/` | Data repair and validation scripts |
 | `testing/` | Validation results before and after correction |
 | `docs/` | Charter, requirements, workflows, security and logs |
@@ -74,7 +74,7 @@ You need SQL Server 2019 or later, a query tool such as VS Code with the SQL Ser
 2. Run `database/schema/01_create_tables.sql`, then `02_load_data.sql`. Every row of the final check should say **OK**.
 3. Run `database/workflow/01_transfer_procedures.sql`, then `02_run_jordan_transfer.sql`.
 4. Run `database/reporting/01_reporting_views.sql`.
-5. Open `powerbi/dashboard/NPG_Workforce.pbip` and click **Refresh**.
+5. Open `powerbi/NPG_Workforce_Dashboard.pbit`. It loads the data by itself.
 6. To see the payroll error, run `python integrations/api/payroll_api.py` and send the Postman requests.
 
 To check the data: `pip install -r requirements.txt`, then `python python/validation/validate_npg_data.py`.
