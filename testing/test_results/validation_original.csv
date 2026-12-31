@@ -1,0 +1,31 @@
+check_id,business_rule,failures,result
+DQ-01,Duplicate primary keys in any file,0,PASS
+DQ-02,Records pointing to an unknown employee,0,PASS
+DQ-03,Employees at an unknown property,0,PASS
+DQ-04,"Job, title and department disagree",0,PASS
+DQ-05,Status and termination record disagree,0,PASS
+DQ-06,Terminated on or before hire date,53,FAIL
+DQ-07,Transferred on or before hire date,54,FAIL
+DQ-08,Transferred on or after termination,4,FAIL
+DQ-09,Approved transfer not on employee record,0,PASS
+DQ-10,Pending/rejected transfer changed the record,0,PASS
+DQ-11,History hire date differs from employee record,0,PASS
+DQ-12,Latest history property differs from employee record,42,FAIL
+DQ-13,Approved transfers missing from integration log,0,PASS
+DQ-14,Employees without a manager (12 department heads allowed),100,FAIL
+DQ-15,Manager has left the company,263,FAIL
+DQ-16,Site staff whose manager is at another property,17339,FAIL
+DQ-17,Employees in a circular reporting line,0,PASS
+DQ-18,Gross pay is not salary / 24 (regular pay),0,PASS
+DQ-19,Net pay is not gross - taxes - deductions,0,PASS
+DQ-20,Leaver paid outside their final pay period,299,FAIL
+DQ-21,Supervisor median pay below senior technician,1,FAIL
+DQ-22,Onboarding Completed with steps still open,136,FAIL
+DQ-23,Hired before Oct 2026 but onboarding not Completed,411,FAIL
+DQ-24,"Audit says terminated, but no matching record",395,FAIL
+DQ-25,"Audit says transfer approved, but no matching record",374,FAIL
+DQ-26,Approved transfers with no audit entry,400,FAIL
+DQ-27,Audit entry dated before the employee was hired,304,FAIL
+DQ-28,Audit entry made by someone not yet hired,307,FAIL
+DQ-29,Jordan Lee (E01024) not set up as planned,1,FAIL
+DQ-30,NPG-0045 not in CA or NPG-0872 not in FL,1,FAIL

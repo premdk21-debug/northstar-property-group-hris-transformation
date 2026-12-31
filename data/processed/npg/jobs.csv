@@ -1,0 +1,61 @@
+job_id,department_id,job_title
+JOB-001,DEPT-001,HR Assistant
+JOB-002,DEPT-001,HR Coordinator
+JOB-003,DEPT-001,HR Generalist
+JOB-004,DEPT-001,HR Manager
+JOB-005,DEPT-001,HR Director
+JOB-006,DEPT-002,Payroll Clerk
+JOB-007,DEPT-002,Payroll Specialist
+JOB-008,DEPT-002,Payroll Analyst
+JOB-009,DEPT-002,Payroll Manager
+JOB-010,DEPT-002,Payroll Director
+JOB-011,DEPT-003,Property Administrator
+JOB-012,DEPT-003,Assistant Property Manager
+JOB-013,DEPT-003,Property Manager
+JOB-014,DEPT-003,Regional Property Manager
+JOB-015,DEPT-003,VP Property Operations
+JOB-016,DEPT-004,AP Specialist
+JOB-017,DEPT-004,Accountant
+JOB-018,DEPT-004,Financial Analyst
+JOB-019,DEPT-004,Finance Manager
+JOB-020,DEPT-004,Finance Director
+JOB-021,DEPT-005,IT Support Specialist
+JOB-022,DEPT-005,Systems Analyst
+JOB-023,DEPT-005,HRIS Analyst
+JOB-024,DEPT-005,HRIS Administrator
+JOB-025,DEPT-005,IT Manager
+JOB-026,DEPT-006,Legal Assistant
+JOB-027,DEPT-006,Contract Specialist
+JOB-028,DEPT-006,Compliance Analyst
+JOB-029,DEPT-006,Legal Manager
+JOB-030,DEPT-006,General Counsel
+JOB-031,DEPT-007,Leasing Assistant
+JOB-032,DEPT-007,Leasing Consultant
+JOB-033,DEPT-007,Senior Leasing Consultant
+JOB-034,DEPT-007,Leasing Manager
+JOB-035,DEPT-007,Regional Leasing Director
+JOB-036,DEPT-008,Maintenance Assistant
+JOB-037,DEPT-008,Maintenance Technician
+JOB-038,DEPT-008,Senior Maintenance Technician
+JOB-039,DEPT-008,Maintenance Supervisor
+JOB-040,DEPT-008,Director of Maintenance
+JOB-041,DEPT-009,Customer Service Representative
+JOB-042,DEPT-009,Resident Services Coordinator
+JOB-043,DEPT-009,Customer Experience Specialist
+JOB-044,DEPT-009,CX Manager
+JOB-045,DEPT-009,Director Customer Experience
+JOB-046,DEPT-010,Compliance Assistant
+JOB-047,DEPT-010,Compliance Specialist
+JOB-048,DEPT-010,Senior Compliance Analyst
+JOB-049,DEPT-010,Compliance Manager
+JOB-050,DEPT-010,Director Compliance
+JOB-051,DEPT-011,Recruiting Coordinator
+JOB-052,DEPT-011,Recruiter
+JOB-053,DEPT-011,Senior Recruiter
+JOB-054,DEPT-011,Talent Acquisition Manager
+JOB-055,DEPT-011,Director Talent Acquisition
+JOB-056,DEPT-012,Administrative Assistant
+JOB-057,DEPT-012,Office Coordinator
+JOB-058,DEPT-012,Executive Assistant
+JOB-059,DEPT-012,Administration Manager
+JOB-060,DEPT-012,Director Administration

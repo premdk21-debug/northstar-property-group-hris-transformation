@@ -1,0 +1,1201 @@
+property_id,property_name,city,state,region,property_type,total_units,property_status,site_role
+NPG-0001,Chicago Residential Property 0001,Chicago,IL,Midwest,Commercial,52,Active,Property
+NPG-0002,Dallas Residential Property 0002,Dallas,TX,South Central,Multifamily,111,Active,Property
+NPG-0003,Columbus Residential Property 0003,Columbus,OH,Midwest,Mixed Use,342,Active,Property
+NPG-0004,Seattle Residential Property 0004,Seattle,WA,West,Multifamily,87,Active,Property
+NPG-0005,Houston Residential Property 0005,Houston,TX,South Central,Multifamily,348,Active,Property
+NPG-0006,Boston Residential Property 0006,Boston,MA,Northeast,Mixed Use,319,Active,Property
+NPG-0007,Austin Residential Property 0007,Austin,TX,South Central,Commercial,341,Active,Headquarters
+NPG-0008,Sacramento Residential Property 0008,Sacramento,CA,West,Commercial,256,Active,Property
+NPG-0009,Oklahoma City Residential Property 0009,Oklahoma City,OK,South Central,Commercial,150,Active,Property
+NPG-0010,Las Vegas Residential Property 0010,Las Vegas,NV,Mountain,Multifamily,234,Active,Property
+NPG-0011,Savannah Residential Property 0011,Savannah,GA,Southeast,Commercial,349,Active,Regional Office
+NPG-0012,Tacoma Residential Property 0012,Tacoma,WA,West,Multifamily,314,Active,Property
+NPG-0013,Charlotte Residential Property 0013,Charlotte,NC,Atlantic,Commercial,322,Active,Property
+NPG-0014,Springfield Residential Property 0014,Springfield,IL,Midwest,Multifamily,335,Active,Property
+NPG-0015,Detroit Residential Property 0015,Detroit,MI,Midwest,Multifamily,63,Active,Property
+NPG-0016,St. Louis Residential Property 0016,St. Louis,MO,Upper Midwest,Multifamily,80,Active,Property
+NPG-0017,Reno Residential Property 0017,Reno,NV,Mountain,Mixed Use,182,Active,Property
+NPG-0018,Springfield Residential Property 0018,Springfield,IL,Midwest,Commercial,123,Active,Property
+NPG-0019,Atlanta Residential Property 0019,Atlanta,GA,Southeast,Multifamily,176,Active,Property
+NPG-0020,Philadelphia Residential Property 0020,Philadelphia,PA,Mid Atlantic,Multifamily,313,Active,Property
+NPG-0021,Colorado Springs Residential Property 0021,Colorado Springs,CO,Mountain,Commercial,234,Active,Property
+NPG-0022,Chicago Residential Property 0022,Chicago,IL,Midwest,Multifamily,206,Active,Property
+NPG-0023,Dallas Residential Property 0023,Dallas,TX,South Central,Mixed Use,201,Active,Property
+NPG-0024,Oklahoma City Residential Property 0024,Oklahoma City,OK,South Central,Commercial,148,Active,Property
+NPG-0025,Provo Residential Property 0025,Provo,UT,Mountain,Mixed Use,242,Active,Property
+NPG-0026,Tucson Residential Property 0026,Tucson,AZ,Mountain,Multifamily,111,Active,Property
+NPG-0027,Rochester Residential Property 0027,Rochester,MN,Upper Midwest,Mixed Use,339,Active,Property
+NPG-0028,New Haven Residential Property 0028,New Haven,CT,Northeast,Multifamily,225,Active,Property
+NPG-0029,Tucson Residential Property 0029,Tucson,AZ,Mountain,Multifamily,86,Active,Property
+NPG-0030,Las Vegas Residential Property 0030,Las Vegas,NV,Mountain,Mixed Use,121,Active,Property
+NPG-0031,Philadelphia Residential Property 0031,Philadelphia,PA,Mid Atlantic,Mixed Use,237,Active,Property
+NPG-0032,Pittsburgh Residential Property 0032,Pittsburgh,PA,Mid Atlantic,Commercial,310,Active,Property
+NPG-0033,Boston Residential Property 0033,Boston,MA,Northeast,Commercial,98,Active,Property
+NPG-0034,St. Louis Residential Property 0034,St. Louis,MO,Upper Midwest,Commercial,97,Active,Property
+NPG-0035,Columbia Residential Property 0035,Columbia,SC,Atlantic,Multifamily,272,Active,Property
+NPG-0036,Rochester Residential Property 0036,Rochester,MN,Upper Midwest,Multifamily,296,Active,Property
+NPG-0037,Newark Residential Property 0037,Newark,NJ,Northeast,Multifamily,192,Active,Property
+NPG-0038,Tucson Residential Property 0038,Tucson,AZ,Mountain,Multifamily,122,Active,Property
+NPG-0039,Pittsburgh Residential Property 0039,Pittsburgh,PA,Mid Atlantic,Multifamily,290,Active,Property
+NPG-0040,Reno Residential Property 0040,Reno,NV,Mountain,Multifamily,197,Active,Property
+NPG-0041,Seattle Residential Property 0041,Seattle,WA,West,Multifamily,330,Active,Property
+NPG-0042,Salem Residential Property 0042,Salem,OR,West,Multifamily,75,Active,Property
+NPG-0043,Tucson Residential Property 0043,Tucson,AZ,Mountain,Multifamily,321,Active,Property
+NPG-0044,Tulsa Residential Property 0044,Tulsa,OK,South Central,Multifamily,148,Active,Property
+NPG-0045,San Diego Residential Property 0045,San Diego,CA,West,Multifamily,244,Active,Property
+NPG-0046,Norfolk Residential Property 0046,Norfolk,VA,Atlantic,Multifamily,101,Active,Property
+NPG-0047,Dallas Residential Property 0047,Dallas,TX,South Central,Multifamily,213,Active,Property
+NPG-0048,Hartford Residential Property 0048,Hartford,CT,Northeast,Multifamily,341,Active,Property
+NPG-0049,Sacramento Residential Property 0049,Sacramento,CA,West,Multifamily,70,Active,Property
+NPG-0050,Portland Residential Property 0050,Portland,OR,West,Multifamily,209,Active,Property
+NPG-0051,Newark Residential Property 0051,Newark,NJ,Northeast,Mixed Use,182,Active,Property
+NPG-0052,Salt Lake City Residential Property 0052,Salt Lake City,UT,Mountain,Mixed Use,332,Active,Property
+NPG-0053,Austin Residential Property 0053,Austin,TX,South Central,Multifamily,248,Active,Property
+NPG-0054,Las Vegas Residential Property 0054,Las Vegas,NV,Mountain,Commercial,260,Active,Property
+NPG-0055,Charleston Residential Property 0055,Charleston,SC,Atlantic,Multifamily,279,Active,Property
+NPG-0056,Columbus Residential Property 0056,Columbus,OH,Midwest,Mixed Use,71,Active,Property
+NPG-0057,Rochester Residential Property 0057,Rochester,MN,Upper Midwest,Multifamily,95,Active,Property
+NPG-0058,Salt Lake City Residential Property 0058,Salt Lake City,UT,Mountain,Mixed Use,314,Active,Property
+NPG-0059,Tucson Residential Property 0059,Tucson,AZ,Mountain,Commercial,133,Active,Property
+NPG-0060,Richmond Residential Property 0060,Richmond,VA,Atlantic,Mixed Use,78,Active,Property
+NPG-0061,Boston Residential Property 0061,Boston,MA,Northeast,Multifamily,65,Active,Property
+NPG-0062,Portland Residential Property 0062,Portland,OR,West,Mixed Use,125,Active,Property
+NPG-0063,Buffalo Residential Property 0063,Buffalo,NY,Northeast,Mixed Use,149,Active,Property
+NPG-0064,Seattle Residential Property 0064,Seattle,WA,West,Multifamily,234,Active,Property
+NPG-0065,Raleigh Residential Property 0065,Raleigh,NC,Atlantic,Commercial,272,Active,Property
+NPG-0066,Charleston Residential Property 0066,Charleston,SC,Atlantic,Multifamily,119,Active,Property
+NPG-0067,Baton Rouge Residential Property 0067,Baton Rouge,LA,Gulf,Multifamily,69,Active,Property
+NPG-0068,Rochester Residential Property 0068,Rochester,MN,Upper Midwest,Multifamily,69,Active,Property
+NPG-0069,New Haven Residential Property 0069,New Haven,CT,Northeast,Multifamily,297,Active,Property
+NPG-0070,Seattle Residential Property 0070,Seattle,WA,West,Multifamily,135,Active,Property
+NPG-0071,Philadelphia Residential Property 0071,Philadelphia,PA,Mid Atlantic,Mixed Use,160,Active,Property
+NPG-0072,Las Vegas Residential Property 0072,Las Vegas,NV,Mountain,Multifamily,336,Active,Property
+NPG-0073,Philadelphia Residential Property 0073,Philadelphia,PA,Mid Atlantic,Commercial,254,Active,Property
+NPG-0074,Oklahoma City Residential Property 0074,Oklahoma City,OK,South Central,Multifamily,200,Active,Property
+NPG-0075,Tulsa Residential Property 0075,Tulsa,OK,South Central,Commercial,107,Active,Property
+NPG-0076,Norfolk Residential Property 0076,Norfolk,VA,Atlantic,Multifamily,77,Active,Property
+NPG-0077,Richmond Residential Property 0077,Richmond,VA,Atlantic,Multifamily,77,Active,Property
+NPG-0078,Trenton Residential Property 0078,Trenton,NJ,Northeast,Commercial,107,Active,Property
+NPG-0079,Portland Residential Property 0079,Portland,OR,West,Commercial,229,Active,Property
+NPG-0080,Colorado Springs Residential Property 0080,Colorado Springs,CO,Mountain,Commercial,318,Active,Property
+NPG-0081,Philadelphia Residential Property 0081,Philadelphia,PA,Mid Atlantic,Commercial,323,Active,Regional Office
+NPG-0082,Columbus Residential Property 0082,Columbus,OH,Midwest,Commercial,108,Active,Property
+NPG-0083,Las Vegas Residential Property 0083,Las Vegas,NV,Mountain,Multifamily,323,Active,Property
+NPG-0084,Tulsa Residential Property 0084,Tulsa,OK,South Central,Multifamily,349,Active,Property
+NPG-0085,Grand Rapids Residential Property 0085,Grand Rapids,MI,Midwest,Commercial,144,Active,Property
+NPG-0086,Trenton Residential Property 0086,Trenton,NJ,Northeast,Multifamily,168,Active,Property
+NPG-0087,Salem Residential Property 0087,Salem,OR,West,Multifamily,181,Active,Property
+NPG-0088,Los Angeles Residential Property 0088,Los Angeles,CA,West,Commercial,106,Active,Property
+NPG-0089,Colorado Springs Residential Property 0089,Colorado Springs,CO,Mountain,Mixed Use,322,Active,Property
+NPG-0090,Boston Residential Property 0090,Boston,MA,Northeast,Multifamily,97,Active,Property
+NPG-0091,Detroit Residential Property 0091,Detroit,MI,Midwest,Multifamily,319,Active,Property
+NPG-0092,Atlanta Residential Property 0092,Atlanta,GA,Southeast,Multifamily,260,Active,Property
+NPG-0093,Tacoma Residential Property 0093,Tacoma,WA,West,Multifamily,226,Active,Property
+NPG-0094,Atlanta Residential Property 0094,Atlanta,GA,Southeast,Multifamily,167,Active,Property
+NPG-0095,Savannah Residential Property 0095,Savannah,GA,Southeast,Multifamily,119,Active,Property
+NPG-0096,Denver Residential Property 0096,Denver,CO,Mountain,Multifamily,251,Active,Property
+NPG-0097,Colorado Springs Residential Property 0097,Colorado Springs,CO,Mountain,Multifamily,250,Active,Property
+NPG-0098,Oklahoma City Residential Property 0098,Oklahoma City,OK,South Central,Mixed Use,95,Active,Property
+NPG-0099,Tacoma Residential Property 0099,Tacoma,WA,West,Multifamily,153,Active,Property
+NPG-0100,Norfolk Residential Property 0100,Norfolk,VA,Atlantic,Multifamily,196,Active,Property
+NPG-0101,Dallas Residential Property 0101,Dallas,TX,South Central,Mixed Use,138,Active,Property
+NPG-0102,Tampa Residential Property 0102,Tampa,FL,Southeast,Commercial,75,Active,Property
+NPG-0103,Savannah Residential Property 0103,Savannah,GA,Southeast,Commercial,314,Active,Property
+NPG-0104,Sacramento Residential Property 0104,Sacramento,CA,West,Multifamily,173,Active,Property
+NPG-0105,New Haven Residential Property 0105,New Haven,CT,Northeast,Multifamily,59,Active,Property
+NPG-0106,Pittsburgh Residential Property 0106,Pittsburgh,PA,Mid Atlantic,Commercial,216,Active,Property
+NPG-0107,Columbia Residential Property 0107,Columbia,SC,Atlantic,Multifamily,237,Active,Property
+NPG-0108,Oklahoma City Residential Property 0108,Oklahoma City,OK,South Central,Multifamily,263,Active,Property
+NPG-0109,Newark Residential Property 0109,Newark,NJ,Northeast,Mixed Use,226,Active,Property
+NPG-0110,Salem Residential Property 0110,Salem,OR,West,Multifamily,200,Active,Property
+NPG-0111,Rochester Residential Property 0111,Rochester,MN,Upper Midwest,Commercial,299,Active,Property
+NPG-0112,Cleveland Residential Property 0112,Cleveland,OH,Midwest,Mixed Use,207,Active,Property
+NPG-0113,Grand Rapids Residential Property 0113,Grand Rapids,MI,Midwest,Multifamily,323,Active,Property
+NPG-0114,Provo Residential Property 0114,Provo,UT,Mountain,Multifamily,234,Active,Property
+NPG-0115,Pittsburgh Residential Property 0115,Pittsburgh,PA,Mid Atlantic,Multifamily,247,Active,Property
+NPG-0116,New Orleans Residential Property 0116,New Orleans,LA,Gulf,Mixed Use,147,Active,Property
+NPG-0117,New Haven Residential Property 0117,New Haven,CT,Northeast,Mixed Use,278,Active,Property
+NPG-0118,Richmond Residential Property 0118,Richmond,VA,Atlantic,Mixed Use,301,Active,Property
+NPG-0119,Minneapolis Residential Property 0119,Minneapolis,MN,Upper Midwest,Commercial,83,Active,Property
+NPG-0120,Trenton Residential Property 0120,Trenton,NJ,Northeast,Multifamily,87,Active,Property
+NPG-0121,Cleveland Residential Property 0121,Cleveland,OH,Midwest,Multifamily,155,Active,Property
+NPG-0122,Phoenix Residential Property 0122,Phoenix,AZ,Mountain,Multifamily,63,Active,Property
+NPG-0123,Albany Residential Property 0123,Albany,NY,Northeast,Mixed Use,273,Active,Property
+NPG-0124,Chicago Residential Property 0124,Chicago,IL,Midwest,Mixed Use,236,Active,Property
+NPG-0125,Charlotte Residential Property 0125,Charlotte,NC,Atlantic,Multifamily,115,Active,Property
+NPG-0126,Kansas City Residential Property 0126,Kansas City,MO,Upper Midwest,Multifamily,257,Active,Property
+NPG-0127,Colorado Springs Residential Property 0127,Colorado Springs,CO,Mountain,Multifamily,65,Active,Property
+NPG-0128,Reno Residential Property 0128,Reno,NV,Mountain,Mixed Use,108,Active,Property
+NPG-0129,Cleveland Residential Property 0129,Cleveland,OH,Midwest,Mixed Use,266,Active,Property
+NPG-0130,Worcester Residential Property 0130,Worcester,MA,Northeast,Mixed Use,121,Active,Property
+NPG-0131,Norfolk Residential Property 0131,Norfolk,VA,Atlantic,Commercial,166,Active,Property
+NPG-0132,St. Louis Residential Property 0132,St. Louis,MO,Upper Midwest,Commercial,162,Active,Property
+NPG-0133,Richmond Residential Property 0133,Richmond,VA,Atlantic,Multifamily,186,Active,Property
+NPG-0134,Tulsa Residential Property 0134,Tulsa,OK,South Central,Multifamily,203,Active,Property
+NPG-0135,Phoenix Residential Property 0135,Phoenix,AZ,Mountain,Mixed Use,158,Active,Property
+NPG-0136,Detroit Residential Property 0136,Detroit,MI,Midwest,Multifamily,149,Active,Property
+NPG-0137,Charleston Residential Property 0137,Charleston,SC,Atlantic,Mixed Use,209,Active,Property
+NPG-0138,Columbia Residential Property 0138,Columbia,SC,Atlantic,Mixed Use,145,Active,Property
+NPG-0139,Charlotte Residential Property 0139,Charlotte,NC,Atlantic,Mixed Use,334,Active,Property
+NPG-0140,Albany Residential Property 0140,Albany,NY,Northeast,Commercial,220,Active,Property
+NPG-0141,St. Louis Residential Property 0141,St. Louis,MO,Upper Midwest,Multifamily,254,Active,Property
+NPG-0142,Albany Residential Property 0142,Albany,NY,Northeast,Mixed Use,179,Active,Property
+NPG-0143,Albany Residential Property 0143,Albany,NY,Northeast,Commercial,239,Active,Property
+NPG-0144,Cleveland Residential Property 0144,Cleveland,OH,Midwest,Mixed Use,124,Active,Property
+NPG-0145,Phoenix Residential Property 0145,Phoenix,AZ,Mountain,Multifamily,241,Active,Property
+NPG-0146,Salem Residential Property 0146,Salem,OR,West,Mixed Use,109,Active,Property
+NPG-0147,Denver Residential Property 0147,Denver,CO,Mountain,Mixed Use,173,Active,Property
+NPG-0148,Orlando Residential Property 0148,Orlando,FL,Southeast,Commercial,272,Active,Property
+NPG-0149,Tampa Residential Property 0149,Tampa,FL,Southeast,Mixed Use,182,Active,Property
+NPG-0150,Oklahoma City Residential Property 0150,Oklahoma City,OK,South Central,Multifamily,280,Active,Property
+NPG-0151,Minneapolis Residential Property 0151,Minneapolis,MN,Upper Midwest,Multifamily,219,Active,Property
+NPG-0152,Chicago Residential Property 0152,Chicago,IL,Midwest,Multifamily,60,Active,Property
+NPG-0153,Dallas Residential Property 0153,Dallas,TX,South Central,Multifamily,50,Active,Property
+NPG-0154,Dallas Residential Property 0154,Dallas,TX,South Central,Multifamily,282,Active,Property
+NPG-0155,Hartford Residential Property 0155,Hartford,CT,Northeast,Commercial,278,Active,Property
+NPG-0156,St. Louis Residential Property 0156,St. Louis,MO,Upper Midwest,Multifamily,125,Active,Property
+NPG-0157,Kansas City Residential Property 0157,Kansas City,MO,Upper Midwest,Multifamily,199,Active,Property
+NPG-0158,Hartford Residential Property 0158,Hartford,CT,Northeast,Mixed Use,199,Active,Property
+NPG-0159,Charlotte Residential Property 0159,Charlotte,NC,Atlantic,Multifamily,78,Active,Property
+NPG-0160,Reno Residential Property 0160,Reno,NV,Mountain,Multifamily,347,Active,Property
+NPG-0161,Hartford Residential Property 0161,Hartford,CT,Northeast,Mixed Use,217,Active,Property
+NPG-0162,Cleveland Residential Property 0162,Cleveland,OH,Midwest,Commercial,75,Active,Property
+NPG-0163,Los Angeles Residential Property 0163,Los Angeles,CA,West,Multifamily,290,Active,Property
+NPG-0164,Charleston Residential Property 0164,Charleston,SC,Atlantic,Multifamily,275,Active,Property
+NPG-0165,Columbia Residential Property 0165,Columbia,SC,Atlantic,Commercial,307,Active,Property
+NPG-0166,Pittsburgh Residential Property 0166,Pittsburgh,PA,Mid Atlantic,Mixed Use,278,Active,Property
+NPG-0167,Rochester Residential Property 0167,Rochester,MN,Upper Midwest,Multifamily,205,Active,Property
+NPG-0168,Salem Residential Property 0168,Salem,OR,West,Multifamily,270,Active,Property
+NPG-0169,St. Louis Residential Property 0169,St. Louis,MO,Upper Midwest,Mixed Use,331,Active,Property
+NPG-0170,Orlando Residential Property 0170,Orlando,FL,Southeast,Commercial,293,Active,Property
+NPG-0171,Colorado Springs Residential Property 0171,Colorado Springs,CO,Mountain,Commercial,148,Active,Property
+NPG-0172,Tulsa Residential Property 0172,Tulsa,OK,South Central,Commercial,183,Active,Property
+NPG-0173,Boston Residential Property 0173,Boston,MA,Northeast,Multifamily,304,Active,Property
+NPG-0174,Portland Residential Property 0174,Portland,OR,West,Mixed Use,248,Active,Property
+NPG-0175,Boston Residential Property 0175,Boston,MA,Northeast,Mixed Use,283,Active,Property
+NPG-0176,Richmond Residential Property 0176,Richmond,VA,Atlantic,Commercial,87,Active,Property
+NPG-0177,Austin Residential Property 0177,Austin,TX,South Central,Commercial,164,Active,Property
+NPG-0178,Cleveland Residential Property 0178,Cleveland,OH,Midwest,Commercial,282,Active,Property
+NPG-0179,Charleston Residential Property 0179,Charleston,SC,Atlantic,Mixed Use,220,Active,Property
+NPG-0180,Tulsa Residential Property 0180,Tulsa,OK,South Central,Multifamily,168,Active,Property
+NPG-0181,Las Vegas Residential Property 0181,Las Vegas,NV,Mountain,Multifamily,201,Active,Property
+NPG-0182,Minneapolis Residential Property 0182,Minneapolis,MN,Upper Midwest,Multifamily,138,Active,Property
+NPG-0183,Rochester Residential Property 0183,Rochester,MN,Upper Midwest,Commercial,181,Active,Property
+NPG-0184,Las Vegas Residential Property 0184,Las Vegas,NV,Mountain,Multifamily,191,Active,Property
+NPG-0185,Atlanta Residential Property 0185,Atlanta,GA,Southeast,Multifamily,194,Active,Property
+NPG-0186,Detroit Residential Property 0186,Detroit,MI,Midwest,Multifamily,180,Active,Property
+NPG-0187,Tacoma Residential Property 0187,Tacoma,WA,West,Mixed Use,104,Active,Property
+NPG-0188,Las Vegas Residential Property 0188,Las Vegas,NV,Mountain,Commercial,333,Active,Property
+NPG-0189,Buffalo Residential Property 0189,Buffalo,NY,Northeast,Commercial,265,Active,Property
+NPG-0190,Denver Residential Property 0190,Denver,CO,Mountain,Mixed Use,169,Active,Property
+NPG-0191,Las Vegas Residential Property 0191,Las Vegas,NV,Mountain,Mixed Use,245,Active,Property
+NPG-0192,Portland Residential Property 0192,Portland,OR,West,Multifamily,117,Active,Property
+NPG-0193,New Haven Residential Property 0193,New Haven,CT,Northeast,Multifamily,83,Active,Property
+NPG-0194,Reno Residential Property 0194,Reno,NV,Mountain,Multifamily,350,Active,Property
+NPG-0195,St. Louis Residential Property 0195,St. Louis,MO,Upper Midwest,Mixed Use,270,Active,Property
+NPG-0196,New Orleans Residential Property 0196,New Orleans,LA,Gulf,Multifamily,196,Active,Property
+NPG-0197,Philadelphia Residential Property 0197,Philadelphia,PA,Mid Atlantic,Multifamily,146,Active,Property
+NPG-0198,Oklahoma City Residential Property 0198,Oklahoma City,OK,South Central,Multifamily,120,Active,Property
+NPG-0199,Denver Residential Property 0199,Denver,CO,Mountain,Multifamily,120,Active,Property
+NPG-0200,Charleston Residential Property 0200,Charleston,SC,Atlantic,Mixed Use,344,Active,Property
+NPG-0201,Baton Rouge Residential Property 0201,Baton Rouge,LA,Gulf,Commercial,158,Active,Property
+NPG-0202,Grand Rapids Residential Property 0202,Grand Rapids,MI,Midwest,Multifamily,272,Active,Property
+NPG-0203,Columbus Residential Property 0203,Columbus,OH,Midwest,Multifamily,175,Active,Property
+NPG-0204,Columbia Residential Property 0204,Columbia,SC,Atlantic,Multifamily,318,Active,Property
+NPG-0205,Chicago Residential Property 0205,Chicago,IL,Midwest,Multifamily,176,Active,Property
+NPG-0206,Portland Residential Property 0206,Portland,OR,West,Commercial,124,Active,Property
+NPG-0207,Pittsburgh Residential Property 0207,Pittsburgh,PA,Mid Atlantic,Multifamily,264,Active,Property
+NPG-0208,Norfolk Residential Property 0208,Norfolk,VA,Atlantic,Commercial,246,Active,Property
+NPG-0209,Trenton Residential Property 0209,Trenton,NJ,Northeast,Multifamily,264,Active,Property
+NPG-0210,Philadelphia Residential Property 0210,Philadelphia,PA,Mid Atlantic,Commercial,261,Active,Property
+NPG-0211,Pittsburgh Residential Property 0211,Pittsburgh,PA,Mid Atlantic,Multifamily,53,Active,Property
+NPG-0212,Houston Residential Property 0212,Houston,TX,South Central,Multifamily,334,Active,Property
+NPG-0213,St. Louis Residential Property 0213,St. Louis,MO,Upper Midwest,Multifamily,335,Active,Property
+NPG-0214,Kansas City Residential Property 0214,Kansas City,MO,Upper Midwest,Mixed Use,280,Active,Property
+NPG-0215,Oklahoma City Residential Property 0215,Oklahoma City,OK,South Central,Mixed Use,339,Active,Property
+NPG-0216,Springfield Residential Property 0216,Springfield,IL,Midwest,Mixed Use,86,Active,Property
+NPG-0217,Savannah Residential Property 0217,Savannah,GA,Southeast,Commercial,210,Active,Property
+NPG-0218,Columbus Residential Property 0218,Columbus,OH,Midwest,Commercial,122,Active,Property
+NPG-0219,Charleston Residential Property 0219,Charleston,SC,Atlantic,Mixed Use,187,Active,Property
+NPG-0220,Kansas City Residential Property 0220,Kansas City,MO,Upper Midwest,Multifamily,272,Active,Property
+NPG-0221,Tampa Residential Property 0221,Tampa,FL,Southeast,Multifamily,205,Active,Property
+NPG-0222,St. Louis Residential Property 0222,St. Louis,MO,Upper Midwest,Multifamily,303,Active,Property
+NPG-0223,Cleveland Residential Property 0223,Cleveland,OH,Midwest,Multifamily,251,Active,Property
+NPG-0224,Provo Residential Property 0224,Provo,UT,Mountain,Mixed Use,295,Active,Property
+NPG-0225,Kansas City Residential Property 0225,Kansas City,MO,Upper Midwest,Commercial,144,Active,Property
+NPG-0226,Boston Residential Property 0226,Boston,MA,Northeast,Mixed Use,187,Active,Property
+NPG-0227,Grand Rapids Residential Property 0227,Grand Rapids,MI,Midwest,Multifamily,102,Active,Property
+NPG-0228,Chicago Residential Property 0228,Chicago,IL,Midwest,Commercial,121,Active,Property
+NPG-0229,Boston Residential Property 0229,Boston,MA,Northeast,Mixed Use,322,Active,Property
+NPG-0230,Portland Residential Property 0230,Portland,OR,West,Mixed Use,98,Active,Property
+NPG-0231,Las Vegas Residential Property 0231,Las Vegas,NV,Mountain,Commercial,295,Active,Property
+NPG-0232,Trenton Residential Property 0232,Trenton,NJ,Northeast,Mixed Use,252,Active,Property
+NPG-0233,Albany Residential Property 0233,Albany,NY,Northeast,Multifamily,273,Active,Property
+NPG-0234,Charlotte Residential Property 0234,Charlotte,NC,Atlantic,Multifamily,346,Active,Property
+NPG-0235,Salem Residential Property 0235,Salem,OR,West,Commercial,252,Active,Property
+NPG-0236,Trenton Residential Property 0236,Trenton,NJ,Northeast,Commercial,41,Active,Property
+NPG-0237,Rochester Residential Property 0237,Rochester,MN,Upper Midwest,Mixed Use,340,Active,Property
+NPG-0238,Tucson Residential Property 0238,Tucson,AZ,Mountain,Mixed Use,315,Active,Property
+NPG-0239,Savannah Residential Property 0239,Savannah,GA,Southeast,Mixed Use,322,Active,Property
+NPG-0240,Norfolk Residential Property 0240,Norfolk,VA,Atlantic,Multifamily,136,Active,Property
+NPG-0241,New Haven Residential Property 0241,New Haven,CT,Northeast,Mixed Use,159,Active,Property
+NPG-0242,Tacoma Residential Property 0242,Tacoma,WA,West,Mixed Use,282,Active,Property
+NPG-0243,Charlotte Residential Property 0243,Charlotte,NC,Atlantic,Multifamily,293,Active,Property
+NPG-0244,Tucson Residential Property 0244,Tucson,AZ,Mountain,Mixed Use,91,Active,Property
+NPG-0245,Reno Residential Property 0245,Reno,NV,Mountain,Multifamily,47,Active,Property
+NPG-0246,Columbia Residential Property 0246,Columbia,SC,Atlantic,Mixed Use,78,Active,Property
+NPG-0247,Tulsa Residential Property 0247,Tulsa,OK,South Central,Multifamily,243,Active,Property
+NPG-0248,Jacksonville Residential Property 0248,Jacksonville,FL,Southeast,Mixed Use,313,Active,Property
+NPG-0249,Jacksonville Residential Property 0249,Jacksonville,FL,Southeast,Multifamily,289,Active,Property
+NPG-0250,Philadelphia Residential Property 0250,Philadelphia,PA,Mid Atlantic,Commercial,160,Active,Property
+NPG-0251,Houston Residential Property 0251,Houston,TX,South Central,Mixed Use,86,Active,Property
+NPG-0252,Las Vegas Residential Property 0252,Las Vegas,NV,Mountain,Multifamily,267,Active,Property
+NPG-0253,Grand Rapids Residential Property 0253,Grand Rapids,MI,Midwest,Multifamily,54,Active,Property
+NPG-0254,Orlando Residential Property 0254,Orlando,FL,Southeast,Commercial,190,Active,Property
+NPG-0255,Savannah Residential Property 0255,Savannah,GA,Southeast,Multifamily,114,Active,Property
+NPG-0256,Trenton Residential Property 0256,Trenton,NJ,Northeast,Multifamily,329,Active,Property
+NPG-0257,Denver Residential Property 0257,Denver,CO,Mountain,Mixed Use,80,Active,Property
+NPG-0258,Philadelphia Residential Property 0258,Philadelphia,PA,Mid Atlantic,Multifamily,294,Active,Property
+NPG-0259,Austin Residential Property 0259,Austin,TX,South Central,Mixed Use,170,Active,Property
+NPG-0260,Oklahoma City Residential Property 0260,Oklahoma City,OK,South Central,Commercial,278,Active,Property
+NPG-0261,Columbus Residential Property 0261,Columbus,OH,Midwest,Mixed Use,77,Active,Property
+NPG-0262,Savannah Residential Property 0262,Savannah,GA,Southeast,Commercial,257,Active,Property
+NPG-0263,Norfolk Residential Property 0263,Norfolk,VA,Atlantic,Mixed Use,141,Active,Property
+NPG-0264,Albany Residential Property 0264,Albany,NY,Northeast,Mixed Use,161,Active,Property
+NPG-0265,New Haven Residential Property 0265,New Haven,CT,Northeast,Commercial,334,Active,Property
+NPG-0266,Grand Rapids Residential Property 0266,Grand Rapids,MI,Midwest,Mixed Use,51,Active,Property
+NPG-0267,Oklahoma City Residential Property 0267,Oklahoma City,OK,South Central,Multifamily,329,Active,Property
+NPG-0268,Pittsburgh Residential Property 0268,Pittsburgh,PA,Mid Atlantic,Multifamily,186,Active,Property
+NPG-0269,Pittsburgh Residential Property 0269,Pittsburgh,PA,Mid Atlantic,Multifamily,152,Active,Property
+NPG-0270,Pittsburgh Residential Property 0270,Pittsburgh,PA,Mid Atlantic,Multifamily,110,Active,Property
+NPG-0271,Chicago Residential Property 0271,Chicago,IL,Midwest,Mixed Use,198,Active,Property
+NPG-0272,Tacoma Residential Property 0272,Tacoma,WA,West,Multifamily,107,Active,Property
+NPG-0273,New Orleans Residential Property 0273,New Orleans,LA,Gulf,Multifamily,252,Active,Property
+NPG-0274,Salt Lake City Residential Property 0274,Salt Lake City,UT,Mountain,Commercial,316,Active,Property
+NPG-0275,Trenton Residential Property 0275,Trenton,NJ,Northeast,Commercial,124,Active,Property
+NPG-0276,Buffalo Residential Property 0276,Buffalo,NY,Northeast,Multifamily,213,Active,Property
+NPG-0277,Richmond Residential Property 0277,Richmond,VA,Atlantic,Multifamily,112,Active,Property
+NPG-0278,Cleveland Residential Property 0278,Cleveland,OH,Midwest,Commercial,325,Active,Property
+NPG-0279,Salem Residential Property 0279,Salem,OR,West,Commercial,47,Active,Property
+NPG-0280,Boston Residential Property 0280,Boston,MA,Northeast,Commercial,272,Active,Property
+NPG-0281,Cleveland Residential Property 0281,Cleveland,OH,Midwest,Mixed Use,339,Active,Property
+NPG-0282,Springfield Residential Property 0282,Springfield,IL,Midwest,Multifamily,95,Active,Property
+NPG-0283,Albany Residential Property 0283,Albany,NY,Northeast,Commercial,327,Active,Property
+NPG-0284,Philadelphia Residential Property 0284,Philadelphia,PA,Mid Atlantic,Mixed Use,72,Active,Property
+NPG-0285,Grand Rapids Residential Property 0285,Grand Rapids,MI,Midwest,Multifamily,249,Active,Property
+NPG-0286,Phoenix Residential Property 0286,Phoenix,AZ,Mountain,Commercial,59,Active,Property
+NPG-0287,Albany Residential Property 0287,Albany,NY,Northeast,Multifamily,89,Active,Property
+NPG-0288,Boston Residential Property 0288,Boston,MA,Northeast,Mixed Use,238,Active,Property
+NPG-0289,Savannah Residential Property 0289,Savannah,GA,Southeast,Multifamily,340,Active,Property
+NPG-0290,Columbia Residential Property 0290,Columbia,SC,Atlantic,Mixed Use,290,Active,Property
+NPG-0291,Oklahoma City Residential Property 0291,Oklahoma City,OK,South Central,Multifamily,229,Active,Property
+NPG-0292,Norfolk Residential Property 0292,Norfolk,VA,Atlantic,Commercial,160,Active,Property
+NPG-0293,Reno Residential Property 0293,Reno,NV,Mountain,Commercial,318,Active,Property
+NPG-0294,Tacoma Residential Property 0294,Tacoma,WA,West,Multifamily,181,Active,Property
+NPG-0295,Reno Residential Property 0295,Reno,NV,Mountain,Multifamily,86,Active,Property
+NPG-0296,Chicago Residential Property 0296,Chicago,IL,Midwest,Commercial,65,Active,Property
+NPG-0297,Dallas Residential Property 0297,Dallas,TX,South Central,Multifamily,329,Active,Property
+NPG-0298,Portland Residential Property 0298,Portland,OR,West,Multifamily,340,Active,Property
+NPG-0299,Austin Residential Property 0299,Austin,TX,South Central,Multifamily,115,Active,Property
+NPG-0300,Oklahoma City Residential Property 0300,Oklahoma City,OK,South Central,Commercial,106,Active,Property
+NPG-0301,Denver Residential Property 0301,Denver,CO,Mountain,Multifamily,53,Active,Property
+NPG-0302,Los Angeles Residential Property 0302,Los Angeles,CA,West,Commercial,161,Active,Property
+NPG-0303,Sacramento Residential Property 0303,Sacramento,CA,West,Multifamily,175,Active,Property
+NPG-0304,Tucson Residential Property 0304,Tucson,AZ,Mountain,Multifamily,309,Active,Property
+NPG-0305,Minneapolis Residential Property 0305,Minneapolis,MN,Upper Midwest,Mixed Use,283,Active,Property
+NPG-0306,St. Louis Residential Property 0306,St. Louis,MO,Upper Midwest,Multifamily,302,Active,Property
+NPG-0307,Richmond Residential Property 0307,Richmond,VA,Atlantic,Commercial,62,Active,Property
+NPG-0308,Richmond Residential Property 0308,Richmond,VA,Atlantic,Mixed Use,71,Active,Property
+NPG-0309,Raleigh Residential Property 0309,Raleigh,NC,Atlantic,Mixed Use,95,Active,Property
+NPG-0310,Grand Rapids Residential Property 0310,Grand Rapids,MI,Midwest,Multifamily,77,Active,Property
+NPG-0311,Jacksonville Residential Property 0311,Jacksonville,FL,Southeast,Multifamily,115,Active,Property
+NPG-0312,Tucson Residential Property 0312,Tucson,AZ,Mountain,Commercial,339,Active,Property
+NPG-0313,Raleigh Residential Property 0313,Raleigh,NC,Atlantic,Mixed Use,272,Active,Property
+NPG-0314,Las Vegas Residential Property 0314,Las Vegas,NV,Mountain,Multifamily,322,Active,Property
+NPG-0315,Charleston Residential Property 0315,Charleston,SC,Atlantic,Mixed Use,156,Active,Property
+NPG-0316,Tampa Residential Property 0316,Tampa,FL,Southeast,Mixed Use,244,Active,Property
+NPG-0317,Minneapolis Residential Property 0317,Minneapolis,MN,Upper Midwest,Mixed Use,200,Active,Property
+NPG-0318,Jacksonville Residential Property 0318,Jacksonville,FL,Southeast,Commercial,170,Active,Property
+NPG-0319,Tucson Residential Property 0319,Tucson,AZ,Mountain,Multifamily,74,Active,Property
+NPG-0320,Portland Residential Property 0320,Portland,OR,West,Multifamily,261,Active,Property
+NPG-0321,Rochester Residential Property 0321,Rochester,MN,Upper Midwest,Multifamily,106,Active,Property
+NPG-0322,New Haven Residential Property 0322,New Haven,CT,Northeast,Mixed Use,102,Active,Property
+NPG-0323,Savannah Residential Property 0323,Savannah,GA,Southeast,Commercial,66,Active,Property
+NPG-0324,Pittsburgh Residential Property 0324,Pittsburgh,PA,Mid Atlantic,Multifamily,220,Active,Property
+NPG-0325,Hartford Residential Property 0325,Hartford,CT,Northeast,Mixed Use,119,Active,Property
+NPG-0326,Dallas Residential Property 0326,Dallas,TX,South Central,Commercial,219,Active,Property
+NPG-0327,Reno Residential Property 0327,Reno,NV,Mountain,Multifamily,333,Active,Property
+NPG-0328,Columbia Residential Property 0328,Columbia,SC,Atlantic,Multifamily,176,Active,Property
+NPG-0329,Colorado Springs Residential Property 0329,Colorado Springs,CO,Mountain,Commercial,198,Active,Property
+NPG-0330,Atlanta Residential Property 0330,Atlanta,GA,Southeast,Multifamily,132,Active,Property
+NPG-0331,New Haven Residential Property 0331,New Haven,CT,Northeast,Multifamily,75,Active,Property
+NPG-0332,Minneapolis Residential Property 0332,Minneapolis,MN,Upper Midwest,Multifamily,86,Active,Property
+NPG-0333,Raleigh Residential Property 0333,Raleigh,NC,Atlantic,Commercial,272,Active,Property
+NPG-0334,Colorado Springs Residential Property 0334,Colorado Springs,CO,Mountain,Commercial,199,Active,Property
+NPG-0335,Kansas City Residential Property 0335,Kansas City,MO,Upper Midwest,Multifamily,66,Active,Property
+NPG-0336,Denver Residential Property 0336,Denver,CO,Mountain,Commercial,81,Active,Property
+NPG-0337,Norfolk Residential Property 0337,Norfolk,VA,Atlantic,Mixed Use,288,Active,Property
+NPG-0338,Charleston Residential Property 0338,Charleston,SC,Atlantic,Multifamily,150,Active,Property
+NPG-0339,Savannah Residential Property 0339,Savannah,GA,Southeast,Commercial,96,Active,Property
+NPG-0340,Cleveland Residential Property 0340,Cleveland,OH,Midwest,Commercial,309,Active,Property
+NPG-0341,Seattle Residential Property 0341,Seattle,WA,West,Multifamily,242,Active,Property
+NPG-0342,Sacramento Residential Property 0342,Sacramento,CA,West,Multifamily,194,Active,Property
+NPG-0343,Kansas City Residential Property 0343,Kansas City,MO,Upper Midwest,Commercial,170,Active,Property
+NPG-0344,Orlando Residential Property 0344,Orlando,FL,Southeast,Mixed Use,43,Active,Property
+NPG-0345,Rochester Residential Property 0345,Rochester,MN,Upper Midwest,Multifamily,129,Active,Property
+NPG-0346,Charlotte Residential Property 0346,Charlotte,NC,Atlantic,Commercial,296,Active,Property
+NPG-0347,Salem Residential Property 0347,Salem,OR,West,Mixed Use,61,Active,Property
+NPG-0348,Los Angeles Residential Property 0348,Los Angeles,CA,West,Commercial,79,Active,Property
+NPG-0349,New Haven Residential Property 0349,New Haven,CT,Northeast,Mixed Use,333,Active,Property
+NPG-0350,Grand Rapids Residential Property 0350,Grand Rapids,MI,Midwest,Multifamily,188,Active,Property
+NPG-0351,Charlotte Residential Property 0351,Charlotte,NC,Atlantic,Multifamily,206,Active,Property
+NPG-0352,Pittsburgh Residential Property 0352,Pittsburgh,PA,Mid Atlantic,Multifamily,225,Active,Property
+NPG-0353,Columbia Residential Property 0353,Columbia,SC,Atlantic,Mixed Use,164,Active,Property
+NPG-0354,New Haven Residential Property 0354,New Haven,CT,Northeast,Multifamily,308,Active,Property
+NPG-0355,Raleigh Residential Property 0355,Raleigh,NC,Atlantic,Multifamily,213,Active,Property
+NPG-0356,Orlando Residential Property 0356,Orlando,FL,Southeast,Multifamily,79,Active,Property
+NPG-0357,Newark Residential Property 0357,Newark,NJ,Northeast,Commercial,218,Active,Property
+NPG-0358,Minneapolis Residential Property 0358,Minneapolis,MN,Upper Midwest,Multifamily,160,Active,Property
+NPG-0359,Tucson Residential Property 0359,Tucson,AZ,Mountain,Multifamily,141,Active,Property
+NPG-0360,Philadelphia Residential Property 0360,Philadelphia,PA,Mid Atlantic,Multifamily,78,Active,Property
+NPG-0361,St. Louis Residential Property 0361,St. Louis,MO,Upper Midwest,Mixed Use,277,Active,Property
+NPG-0362,Cleveland Residential Property 0362,Cleveland,OH,Midwest,Multifamily,201,Active,Property
+NPG-0363,Richmond Residential Property 0363,Richmond,VA,Atlantic,Mixed Use,280,Active,Property
+NPG-0364,Springfield Residential Property 0364,Springfield,IL,Midwest,Multifamily,180,Active,Property
+NPG-0365,Atlanta Residential Property 0365,Atlanta,GA,Southeast,Mixed Use,198,Active,Property
+NPG-0366,Richmond Residential Property 0366,Richmond,VA,Atlantic,Commercial,69,Active,Property
+NPG-0367,Baton Rouge Residential Property 0367,Baton Rouge,LA,Gulf,Mixed Use,86,Active,Property
+NPG-0368,Richmond Residential Property 0368,Richmond,VA,Atlantic,Multifamily,270,Active,Property
+NPG-0369,Jacksonville Residential Property 0369,Jacksonville,FL,Southeast,Multifamily,283,Active,Property
+NPG-0370,Tacoma Residential Property 0370,Tacoma,WA,West,Commercial,92,Active,Property
+NPG-0371,Detroit Residential Property 0371,Detroit,MI,Midwest,Multifamily,298,Active,Property
+NPG-0372,Seattle Residential Property 0372,Seattle,WA,West,Mixed Use,264,Active,Property
+NPG-0373,Newark Residential Property 0373,Newark,NJ,Northeast,Commercial,226,Active,Property
+NPG-0374,New Orleans Residential Property 0374,New Orleans,LA,Gulf,Commercial,249,Active,Property
+NPG-0375,Columbus Residential Property 0375,Columbus,OH,Midwest,Multifamily,211,Active,Property
+NPG-0376,Orlando Residential Property 0376,Orlando,FL,Southeast,Mixed Use,325,Active,Property
+NPG-0377,New Orleans Residential Property 0377,New Orleans,LA,Gulf,Multifamily,348,Active,Property
+NPG-0378,Orlando Residential Property 0378,Orlando,FL,Southeast,Multifamily,338,Active,Property
+NPG-0379,Savannah Residential Property 0379,Savannah,GA,Southeast,Multifamily,240,Active,Property
+NPG-0380,Philadelphia Residential Property 0380,Philadelphia,PA,Mid Atlantic,Mixed Use,198,Active,Property
+NPG-0381,Springfield Residential Property 0381,Springfield,IL,Midwest,Multifamily,105,Active,Property
+NPG-0382,Springfield Residential Property 0382,Springfield,IL,Midwest,Commercial,300,Active,Property
+NPG-0383,Los Angeles Residential Property 0383,Los Angeles,CA,West,Multifamily,198,Active,Property
+NPG-0384,Provo Residential Property 0384,Provo,UT,Mountain,Multifamily,288,Active,Property
+NPG-0385,Dallas Residential Property 0385,Dallas,TX,South Central,Multifamily,119,Active,Property
+NPG-0386,Baton Rouge Residential Property 0386,Baton Rouge,LA,Gulf,Multifamily,299,Active,Property
+NPG-0387,Cleveland Residential Property 0387,Cleveland,OH,Midwest,Mixed Use,107,Active,Property
+NPG-0388,Phoenix Residential Property 0388,Phoenix,AZ,Mountain,Multifamily,132,Active,Property
+NPG-0389,Rochester Residential Property 0389,Rochester,MN,Upper Midwest,Mixed Use,62,Active,Property
+NPG-0390,Atlanta Residential Property 0390,Atlanta,GA,Southeast,Commercial,267,Active,Property
+NPG-0391,St. Louis Residential Property 0391,St. Louis,MO,Upper Midwest,Multifamily,159,Active,Property
+NPG-0392,New Orleans Residential Property 0392,New Orleans,LA,Gulf,Commercial,139,Active,Property
+NPG-0393,Cleveland Residential Property 0393,Cleveland,OH,Midwest,Commercial,276,Active,Property
+NPG-0394,St. Louis Residential Property 0394,St. Louis,MO,Upper Midwest,Mixed Use,297,Active,Property
+NPG-0395,Denver Residential Property 0395,Denver,CO,Mountain,Multifamily,349,Active,Property
+NPG-0396,Oklahoma City Residential Property 0396,Oklahoma City,OK,South Central,Commercial,286,Active,Property
+NPG-0397,Boston Residential Property 0397,Boston,MA,Northeast,Multifamily,304,Active,Property
+NPG-0398,Baton Rouge Residential Property 0398,Baton Rouge,LA,Gulf,Commercial,122,Active,Property
+NPG-0399,Richmond Residential Property 0399,Richmond,VA,Atlantic,Multifamily,263,Active,Property
+NPG-0400,Austin Residential Property 0400,Austin,TX,South Central,Multifamily,218,Active,Property
+NPG-0401,Columbia Residential Property 0401,Columbia,SC,Atlantic,Commercial,242,Active,Property
+NPG-0402,Austin Residential Property 0402,Austin,TX,South Central,Commercial,81,Active,Property
+NPG-0403,Dallas Residential Property 0403,Dallas,TX,South Central,Multifamily,203,Active,Property
+NPG-0404,Grand Rapids Residential Property 0404,Grand Rapids,MI,Midwest,Multifamily,114,Active,Property
+NPG-0405,Tacoma Residential Property 0405,Tacoma,WA,West,Multifamily,281,Active,Property
+NPG-0406,St. Louis Residential Property 0406,St. Louis,MO,Upper Midwest,Multifamily,269,Active,Property
+NPG-0407,Portland Residential Property 0407,Portland,OR,West,Multifamily,171,Active,Property
+NPG-0408,Tucson Residential Property 0408,Tucson,AZ,Mountain,Commercial,96,Active,Property
+NPG-0409,Austin Residential Property 0409,Austin,TX,South Central,Multifamily,102,Active,Property
+NPG-0410,Austin Residential Property 0410,Austin,TX,South Central,Multifamily,274,Active,Property
+NPG-0411,Reno Residential Property 0411,Reno,NV,Mountain,Multifamily,345,Active,Property
+NPG-0412,Chicago Residential Property 0412,Chicago,IL,Midwest,Commercial,113,Active,Property
+NPG-0413,Columbia Residential Property 0413,Columbia,SC,Atlantic,Multifamily,220,Active,Property
+NPG-0414,New Haven Residential Property 0414,New Haven,CT,Northeast,Multifamily,135,Active,Property
+NPG-0415,Trenton Residential Property 0415,Trenton,NJ,Northeast,Multifamily,74,Active,Property
+NPG-0416,Raleigh Residential Property 0416,Raleigh,NC,Atlantic,Mixed Use,62,Active,Property
+NPG-0417,Savannah Residential Property 0417,Savannah,GA,Southeast,Commercial,48,Active,Property
+NPG-0418,Salem Residential Property 0418,Salem,OR,West,Multifamily,163,Active,Property
+NPG-0419,St. Louis Residential Property 0419,St. Louis,MO,Upper Midwest,Multifamily,108,Active,Property
+NPG-0420,Savannah Residential Property 0420,Savannah,GA,Southeast,Mixed Use,129,Active,Property
+NPG-0421,Grand Rapids Residential Property 0421,Grand Rapids,MI,Midwest,Multifamily,133,Active,Property
+NPG-0422,Salem Residential Property 0422,Salem,OR,West,Commercial,58,Active,Property
+NPG-0423,Salt Lake City Residential Property 0423,Salt Lake City,UT,Mountain,Multifamily,142,Active,Property
+NPG-0424,Tampa Residential Property 0424,Tampa,FL,Southeast,Mixed Use,303,Active,Property
+NPG-0425,Worcester Residential Property 0425,Worcester,MA,Northeast,Multifamily,169,Active,Property
+NPG-0426,Kansas City Residential Property 0426,Kansas City,MO,Upper Midwest,Commercial,186,Active,Property
+NPG-0427,Kansas City Residential Property 0427,Kansas City,MO,Upper Midwest,Commercial,209,Active,Property
+NPG-0428,Reno Residential Property 0428,Reno,NV,Mountain,Mixed Use,263,Active,Property
+NPG-0429,Rochester Residential Property 0429,Rochester,MN,Upper Midwest,Commercial,237,Active,Property
+NPG-0430,Colorado Springs Residential Property 0430,Colorado Springs,CO,Mountain,Commercial,294,Active,Property
+NPG-0431,Trenton Residential Property 0431,Trenton,NJ,Northeast,Mixed Use,82,Active,Property
+NPG-0432,Salem Residential Property 0432,Salem,OR,West,Multifamily,348,Active,Property
+NPG-0433,Worcester Residential Property 0433,Worcester,MA,Northeast,Multifamily,204,Active,Property
+NPG-0434,Salem Residential Property 0434,Salem,OR,West,Commercial,191,Active,Property
+NPG-0435,Norfolk Residential Property 0435,Norfolk,VA,Atlantic,Mixed Use,125,Active,Property
+NPG-0436,Savannah Residential Property 0436,Savannah,GA,Southeast,Commercial,61,Active,Property
+NPG-0437,Pittsburgh Residential Property 0437,Pittsburgh,PA,Mid Atlantic,Multifamily,180,Active,Property
+NPG-0438,Salem Residential Property 0438,Salem,OR,West,Multifamily,226,Active,Property
+NPG-0439,Sacramento Residential Property 0439,Sacramento,CA,West,Multifamily,264,Active,Property
+NPG-0440,Phoenix Residential Property 0440,Phoenix,AZ,Mountain,Commercial,160,Active,Property
+NPG-0441,Savannah Residential Property 0441,Savannah,GA,Southeast,Multifamily,330,Active,Property
+NPG-0442,Philadelphia Residential Property 0442,Philadelphia,PA,Mid Atlantic,Commercial,270,Active,Property
+NPG-0443,Savannah Residential Property 0443,Savannah,GA,Southeast,Multifamily,79,Active,Property
+NPG-0444,Trenton Residential Property 0444,Trenton,NJ,Northeast,Commercial,243,Active,Property
+NPG-0445,Springfield Residential Property 0445,Springfield,IL,Midwest,Multifamily,167,Active,Property
+NPG-0446,San Diego Residential Property 0446,San Diego,CA,West,Mixed Use,135,Active,Property
+NPG-0447,Trenton Residential Property 0447,Trenton,NJ,Northeast,Multifamily,327,Active,Property
+NPG-0448,Tulsa Residential Property 0448,Tulsa,OK,South Central,Multifamily,268,Active,Property
+NPG-0449,Pittsburgh Residential Property 0449,Pittsburgh,PA,Mid Atlantic,Multifamily,291,Active,Property
+NPG-0450,Las Vegas Residential Property 0450,Las Vegas,NV,Mountain,Mixed Use,77,Active,Property
+NPG-0451,Colorado Springs Residential Property 0451,Colorado Springs,CO,Mountain,Commercial,84,Active,Property
+NPG-0452,Cleveland Residential Property 0452,Cleveland,OH,Midwest,Commercial,73,Active,Property
+NPG-0453,Baton Rouge Residential Property 0453,Baton Rouge,LA,Gulf,Commercial,129,Active,Property
+NPG-0454,Newark Residential Property 0454,Newark,NJ,Northeast,Multifamily,102,Active,Property
+NPG-0455,Phoenix Residential Property 0455,Phoenix,AZ,Mountain,Multifamily,292,Active,Property
+NPG-0456,Savannah Residential Property 0456,Savannah,GA,Southeast,Multifamily,279,Active,Property
+NPG-0457,Philadelphia Residential Property 0457,Philadelphia,PA,Mid Atlantic,Commercial,73,Active,Property
+NPG-0458,Raleigh Residential Property 0458,Raleigh,NC,Atlantic,Mixed Use,309,Active,Property
+NPG-0459,St. Louis Residential Property 0459,St. Louis,MO,Upper Midwest,Multifamily,334,Active,Property
+NPG-0460,Tucson Residential Property 0460,Tucson,AZ,Mountain,Mixed Use,77,Active,Property
+NPG-0461,Norfolk Residential Property 0461,Norfolk,VA,Atlantic,Multifamily,105,Active,Property
+NPG-0462,Kansas City Residential Property 0462,Kansas City,MO,Upper Midwest,Multifamily,261,Active,Property
+NPG-0463,Las Vegas Residential Property 0463,Las Vegas,NV,Mountain,Multifamily,195,Active,Property
+NPG-0464,Colorado Springs Residential Property 0464,Colorado Springs,CO,Mountain,Commercial,155,Active,Property
+NPG-0465,Trenton Residential Property 0465,Trenton,NJ,Northeast,Commercial,80,Active,Property
+NPG-0466,Provo Residential Property 0466,Provo,UT,Mountain,Commercial,104,Active,Property
+NPG-0467,Philadelphia Residential Property 0467,Philadelphia,PA,Mid Atlantic,Multifamily,297,Active,Property
+NPG-0468,Hartford Residential Property 0468,Hartford,CT,Northeast,Commercial,127,Active,Property
+NPG-0469,Hartford Residential Property 0469,Hartford,CT,Northeast,Multifamily,54,Active,Property
+NPG-0470,Tacoma Residential Property 0470,Tacoma,WA,West,Mixed Use,147,Active,Property
+NPG-0471,Philadelphia Residential Property 0471,Philadelphia,PA,Mid Atlantic,Commercial,294,Active,Property
+NPG-0472,Springfield Residential Property 0472,Springfield,IL,Midwest,Multifamily,287,Active,Property
+NPG-0473,Cleveland Residential Property 0473,Cleveland,OH,Midwest,Mixed Use,192,Active,Property
+NPG-0474,Portland Residential Property 0474,Portland,OR,West,Mixed Use,120,Active,Property
+NPG-0475,Charleston Residential Property 0475,Charleston,SC,Atlantic,Multifamily,277,Active,Property
+NPG-0476,Jacksonville Residential Property 0476,Jacksonville,FL,Southeast,Commercial,113,Active,Property
+NPG-0477,Grand Rapids Residential Property 0477,Grand Rapids,MI,Midwest,Mixed Use,216,Active,Property
+NPG-0478,Tucson Residential Property 0478,Tucson,AZ,Mountain,Multifamily,303,Active,Property
+NPG-0479,Orlando Residential Property 0479,Orlando,FL,Southeast,Multifamily,278,Active,Property
+NPG-0480,Tulsa Residential Property 0480,Tulsa,OK,South Central,Multifamily,166,Active,Property
+NPG-0481,Las Vegas Residential Property 0481,Las Vegas,NV,Mountain,Mixed Use,188,Active,Property
+NPG-0482,Pittsburgh Residential Property 0482,Pittsburgh,PA,Mid Atlantic,Multifamily,167,Active,Property
+NPG-0483,Jacksonville Residential Property 0483,Jacksonville,FL,Southeast,Multifamily,200,Active,Property
+NPG-0484,Kansas City Residential Property 0484,Kansas City,MO,Upper Midwest,Mixed Use,295,Active,Property
+NPG-0485,Buffalo Residential Property 0485,Buffalo,NY,Northeast,Multifamily,294,Active,Property
+NPG-0486,Salem Residential Property 0486,Salem,OR,West,Mixed Use,298,Active,Property
+NPG-0487,Dallas Residential Property 0487,Dallas,TX,South Central,Commercial,338,Active,Property
+NPG-0488,Seattle Residential Property 0488,Seattle,WA,West,Mixed Use,184,Active,Property
+NPG-0489,Pittsburgh Residential Property 0489,Pittsburgh,PA,Mid Atlantic,Multifamily,186,Active,Property
+NPG-0490,Reno Residential Property 0490,Reno,NV,Mountain,Commercial,108,Active,Property
+NPG-0491,Rochester Residential Property 0491,Rochester,MN,Upper Midwest,Commercial,246,Active,Property
+NPG-0492,Tacoma Residential Property 0492,Tacoma,WA,West,Multifamily,66,Active,Property
+NPG-0493,Savannah Residential Property 0493,Savannah,GA,Southeast,Mixed Use,77,Active,Property
+NPG-0494,Trenton Residential Property 0494,Trenton,NJ,Northeast,Commercial,321,Active,Property
+NPG-0495,Philadelphia Residential Property 0495,Philadelphia,PA,Mid Atlantic,Multifamily,105,Active,Property
+NPG-0496,Raleigh Residential Property 0496,Raleigh,NC,Atlantic,Commercial,213,Active,Property
+NPG-0497,Kansas City Residential Property 0497,Kansas City,MO,Upper Midwest,Mixed Use,141,Active,Property
+NPG-0498,Newark Residential Property 0498,Newark,NJ,Northeast,Multifamily,63,Active,Property
+NPG-0499,Tucson Residential Property 0499,Tucson,AZ,Mountain,Mixed Use,282,Active,Property
+NPG-0500,Phoenix Residential Property 0500,Phoenix,AZ,Mountain,Commercial,207,Active,Property
+NPG-0501,Colorado Springs Residential Property 0501,Colorado Springs,CO,Mountain,Commercial,193,Active,Property
+NPG-0502,Trenton Residential Property 0502,Trenton,NJ,Northeast,Commercial,328,Active,Property
+NPG-0503,Albany Residential Property 0503,Albany,NY,Northeast,Commercial,228,Active,Property
+NPG-0504,Columbus Residential Property 0504,Columbus,OH,Midwest,Commercial,253,Active,Property
+NPG-0505,Minneapolis Residential Property 0505,Minneapolis,MN,Upper Midwest,Mixed Use,345,Active,Property
+NPG-0506,Oklahoma City Residential Property 0506,Oklahoma City,OK,South Central,Mixed Use,66,Active,Property
+NPG-0507,Colorado Springs Residential Property 0507,Colorado Springs,CO,Mountain,Multifamily,115,Active,Property
+NPG-0508,Seattle Residential Property 0508,Seattle,WA,West,Multifamily,137,Active,Property
+NPG-0509,Norfolk Residential Property 0509,Norfolk,VA,Atlantic,Multifamily,254,Active,Property
+NPG-0510,Columbia Residential Property 0510,Columbia,SC,Atlantic,Mixed Use,250,Active,Property
+NPG-0511,Minneapolis Residential Property 0511,Minneapolis,MN,Upper Midwest,Multifamily,110,Active,Property
+NPG-0512,Worcester Residential Property 0512,Worcester,MA,Northeast,Mixed Use,284,Active,Property
+NPG-0513,Orlando Residential Property 0513,Orlando,FL,Southeast,Commercial,275,Active,Property
+NPG-0514,Worcester Residential Property 0514,Worcester,MA,Northeast,Mixed Use,175,Active,Property
+NPG-0515,Salt Lake City Residential Property 0515,Salt Lake City,UT,Mountain,Commercial,182,Active,Property
+NPG-0516,Austin Residential Property 0516,Austin,TX,South Central,Multifamily,187,Active,Property
+NPG-0517,Grand Rapids Residential Property 0517,Grand Rapids,MI,Midwest,Mixed Use,202,Active,Property
+NPG-0518,Savannah Residential Property 0518,Savannah,GA,Southeast,Multifamily,187,Active,Property
+NPG-0519,New Haven Residential Property 0519,New Haven,CT,Northeast,Commercial,242,Active,Property
+NPG-0520,Kansas City Residential Property 0520,Kansas City,MO,Upper Midwest,Multifamily,188,Active,Property
+NPG-0521,Baton Rouge Residential Property 0521,Baton Rouge,LA,Gulf,Mixed Use,217,Active,Property
+NPG-0522,Springfield Residential Property 0522,Springfield,IL,Midwest,Multifamily,285,Active,Property
+NPG-0523,Provo Residential Property 0523,Provo,UT,Mountain,Commercial,327,Active,Property
+NPG-0524,Phoenix Residential Property 0524,Phoenix,AZ,Mountain,Multifamily,340,Active,Property
+NPG-0525,Dallas Residential Property 0525,Dallas,TX,South Central,Multifamily,311,Active,Property
+NPG-0526,Chicago Residential Property 0526,Chicago,IL,Midwest,Multifamily,66,Active,Property
+NPG-0527,Charleston Residential Property 0527,Charleston,SC,Atlantic,Multifamily,281,Active,Property
+NPG-0528,Columbus Residential Property 0528,Columbus,OH,Midwest,Multifamily,42,Active,Property
+NPG-0529,Charleston Residential Property 0529,Charleston,SC,Atlantic,Multifamily,284,Active,Property
+NPG-0530,St. Louis Residential Property 0530,St. Louis,MO,Upper Midwest,Commercial,204,Active,Property
+NPG-0531,Chicago Residential Property 0531,Chicago,IL,Midwest,Multifamily,85,Active,Property
+NPG-0532,Boston Residential Property 0532,Boston,MA,Northeast,Mixed Use,129,Active,Property
+NPG-0533,Denver Residential Property 0533,Denver,CO,Mountain,Mixed Use,243,Active,Property
+NPG-0534,Colorado Springs Residential Property 0534,Colorado Springs,CO,Mountain,Multifamily,59,Active,Property
+NPG-0535,Baton Rouge Residential Property 0535,Baton Rouge,LA,Gulf,Commercial,211,Active,Property
+NPG-0536,Norfolk Residential Property 0536,Norfolk,VA,Atlantic,Mixed Use,108,Active,Property
+NPG-0537,Oklahoma City Residential Property 0537,Oklahoma City,OK,South Central,Commercial,97,Active,Property
+NPG-0538,Colorado Springs Residential Property 0538,Colorado Springs,CO,Mountain,Multifamily,171,Active,Property
+NPG-0539,San Diego Residential Property 0539,San Diego,CA,West,Commercial,212,Active,Property
+NPG-0540,Hartford Residential Property 0540,Hartford,CT,Northeast,Mixed Use,129,Active,Property
+NPG-0541,Charleston Residential Property 0541,Charleston,SC,Atlantic,Mixed Use,84,Active,Property
+NPG-0542,Columbus Residential Property 0542,Columbus,OH,Midwest,Multifamily,134,Active,Property
+NPG-0543,Buffalo Residential Property 0543,Buffalo,NY,Northeast,Multifamily,167,Active,Property
+NPG-0544,Tulsa Residential Property 0544,Tulsa,OK,South Central,Mixed Use,160,Active,Property
+NPG-0545,St. Louis Residential Property 0545,St. Louis,MO,Upper Midwest,Commercial,208,Active,Property
+NPG-0546,Hartford Residential Property 0546,Hartford,CT,Northeast,Commercial,173,Active,Property
+NPG-0547,Detroit Residential Property 0547,Detroit,MI,Midwest,Multifamily,71,Active,Property
+NPG-0548,Norfolk Residential Property 0548,Norfolk,VA,Atlantic,Mixed Use,121,Active,Property
+NPG-0549,Cleveland Residential Property 0549,Cleveland,OH,Midwest,Commercial,100,Active,Property
+NPG-0550,Atlanta Residential Property 0550,Atlanta,GA,Southeast,Multifamily,152,Active,Property
+NPG-0551,Albany Residential Property 0551,Albany,NY,Northeast,Commercial,272,Active,Property
+NPG-0552,Charleston Residential Property 0552,Charleston,SC,Atlantic,Multifamily,315,Active,Property
+NPG-0553,Kansas City Residential Property 0553,Kansas City,MO,Upper Midwest,Multifamily,345,Active,Property
+NPG-0554,Trenton Residential Property 0554,Trenton,NJ,Northeast,Commercial,310,Active,Property
+NPG-0555,Portland Residential Property 0555,Portland,OR,West,Multifamily,71,Active,Property
+NPG-0556,Hartford Residential Property 0556,Hartford,CT,Northeast,Commercial,124,Active,Property
+NPG-0557,Trenton Residential Property 0557,Trenton,NJ,Northeast,Multifamily,99,Active,Property
+NPG-0558,Grand Rapids Residential Property 0558,Grand Rapids,MI,Midwest,Mixed Use,86,Active,Property
+NPG-0559,Tacoma Residential Property 0559,Tacoma,WA,West,Mixed Use,107,Active,Property
+NPG-0560,Richmond Residential Property 0560,Richmond,VA,Atlantic,Mixed Use,326,Active,Property
+NPG-0561,Cleveland Residential Property 0561,Cleveland,OH,Midwest,Mixed Use,51,Active,Property
+NPG-0562,Oklahoma City Residential Property 0562,Oklahoma City,OK,South Central,Multifamily,151,Active,Property
+NPG-0563,Tacoma Residential Property 0563,Tacoma,WA,West,Multifamily,216,Active,Property
+NPG-0564,Boston Residential Property 0564,Boston,MA,Northeast,Mixed Use,75,Active,Property
+NPG-0565,Tacoma Residential Property 0565,Tacoma,WA,West,Multifamily,249,Active,Property
+NPG-0566,Kansas City Residential Property 0566,Kansas City,MO,Upper Midwest,Commercial,255,Active,Property
+NPG-0567,Raleigh Residential Property 0567,Raleigh,NC,Atlantic,Mixed Use,233,Active,Property
+NPG-0568,Portland Residential Property 0568,Portland,OR,West,Multifamily,218,Active,Property
+NPG-0569,Colorado Springs Residential Property 0569,Colorado Springs,CO,Mountain,Multifamily,310,Active,Property
+NPG-0570,Minneapolis Residential Property 0570,Minneapolis,MN,Upper Midwest,Multifamily,41,Active,Property
+NPG-0571,New Orleans Residential Property 0571,New Orleans,LA,Gulf,Mixed Use,318,Active,Property
+NPG-0572,Worcester Residential Property 0572,Worcester,MA,Northeast,Multifamily,157,Active,Property
+NPG-0573,Norfolk Residential Property 0573,Norfolk,VA,Atlantic,Commercial,119,Active,Property
+NPG-0574,Salt Lake City Residential Property 0574,Salt Lake City,UT,Mountain,Mixed Use,56,Active,Property
+NPG-0575,Philadelphia Residential Property 0575,Philadelphia,PA,Mid Atlantic,Multifamily,163,Active,Property
+NPG-0576,Portland Residential Property 0576,Portland,OR,West,Multifamily,344,Active,Property
+NPG-0577,Richmond Residential Property 0577,Richmond,VA,Atlantic,Multifamily,165,Active,Property
+NPG-0578,Raleigh Residential Property 0578,Raleigh,NC,Atlantic,Multifamily,159,Active,Property
+NPG-0579,Kansas City Residential Property 0579,Kansas City,MO,Upper Midwest,Commercial,111,Active,Property
+NPG-0580,Houston Residential Property 0580,Houston,TX,South Central,Commercial,334,Active,Property
+NPG-0581,New Haven Residential Property 0581,New Haven,CT,Northeast,Commercial,161,Active,Property
+NPG-0582,Phoenix Residential Property 0582,Phoenix,AZ,Mountain,Commercial,251,Active,Property
+NPG-0583,Oklahoma City Residential Property 0583,Oklahoma City,OK,South Central,Multifamily,325,Active,Property
+NPG-0584,Springfield Residential Property 0584,Springfield,IL,Midwest,Mixed Use,324,Active,Property
+NPG-0585,Tacoma Residential Property 0585,Tacoma,WA,West,Commercial,235,Active,Property
+NPG-0586,Grand Rapids Residential Property 0586,Grand Rapids,MI,Midwest,Multifamily,249,Active,Property
+NPG-0587,New Orleans Residential Property 0587,New Orleans,LA,Gulf,Mixed Use,134,Active,Property
+NPG-0588,Dallas Residential Property 0588,Dallas,TX,South Central,Multifamily,193,Active,Property
+NPG-0589,Richmond Residential Property 0589,Richmond,VA,Atlantic,Mixed Use,327,Active,Property
+NPG-0590,Columbia Residential Property 0590,Columbia,SC,Atlantic,Multifamily,238,Active,Property
+NPG-0591,Oklahoma City Residential Property 0591,Oklahoma City,OK,South Central,Multifamily,209,Active,Property
+NPG-0592,Norfolk Residential Property 0592,Norfolk,VA,Atlantic,Multifamily,87,Active,Property
+NPG-0593,Tacoma Residential Property 0593,Tacoma,WA,West,Multifamily,233,Active,Property
+NPG-0594,Portland Residential Property 0594,Portland,OR,West,Multifamily,340,Active,Property
+NPG-0595,Albany Residential Property 0595,Albany,NY,Northeast,Commercial,210,Active,Property
+NPG-0596,Sacramento Residential Property 0596,Sacramento,CA,West,Multifamily,137,Active,Property
+NPG-0597,Rochester Residential Property 0597,Rochester,MN,Upper Midwest,Multifamily,164,Active,Property
+NPG-0598,Charlotte Residential Property 0598,Charlotte,NC,Atlantic,Commercial,322,Active,Property
+NPG-0599,St. Louis Residential Property 0599,St. Louis,MO,Upper Midwest,Mixed Use,234,Active,Property
+NPG-0600,Worcester Residential Property 0600,Worcester,MA,Northeast,Commercial,197,Active,Property
+NPG-0601,Savannah Residential Property 0601,Savannah,GA,Southeast,Multifamily,278,Active,Property
+NPG-0602,Rochester Residential Property 0602,Rochester,MN,Upper Midwest,Multifamily,203,Active,Property
+NPG-0603,Savannah Residential Property 0603,Savannah,GA,Southeast,Multifamily,251,Active,Property
+NPG-0604,Hartford Residential Property 0604,Hartford,CT,Northeast,Multifamily,114,Active,Property
+NPG-0605,Tulsa Residential Property 0605,Tulsa,OK,South Central,Multifamily,191,Active,Property
+NPG-0606,Provo Residential Property 0606,Provo,UT,Mountain,Mixed Use,157,Active,Property
+NPG-0607,Hartford Residential Property 0607,Hartford,CT,Northeast,Commercial,295,Active,Property
+NPG-0608,Tulsa Residential Property 0608,Tulsa,OK,South Central,Mixed Use,291,Active,Property
+NPG-0609,Colorado Springs Residential Property 0609,Colorado Springs,CO,Mountain,Multifamily,126,Active,Property
+NPG-0610,Rochester Residential Property 0610,Rochester,MN,Upper Midwest,Multifamily,134,Active,Property
+NPG-0611,Newark Residential Property 0611,Newark,NJ,Northeast,Multifamily,78,Active,Property
+NPG-0612,Kansas City Residential Property 0612,Kansas City,MO,Upper Midwest,Multifamily,251,Active,Property
+NPG-0613,Chicago Residential Property 0613,Chicago,IL,Midwest,Multifamily,74,Active,Property
+NPG-0614,Sacramento Residential Property 0614,Sacramento,CA,West,Mixed Use,298,Active,Property
+NPG-0615,Atlanta Residential Property 0615,Atlanta,GA,Southeast,Mixed Use,287,Active,Property
+NPG-0616,Sacramento Residential Property 0616,Sacramento,CA,West,Mixed Use,312,Active,Property
+NPG-0617,Sacramento Residential Property 0617,Sacramento,CA,West,Commercial,311,Active,Property
+NPG-0618,Worcester Residential Property 0618,Worcester,MA,Northeast,Mixed Use,48,Active,Property
+NPG-0619,Denver Residential Property 0619,Denver,CO,Mountain,Multifamily,89,Active,Property
+NPG-0620,Dallas Residential Property 0620,Dallas,TX,South Central,Commercial,309,Active,Property
+NPG-0621,Savannah Residential Property 0621,Savannah,GA,Southeast,Multifamily,243,Active,Property
+NPG-0622,Savannah Residential Property 0622,Savannah,GA,Southeast,Multifamily,275,Active,Property
+NPG-0623,Detroit Residential Property 0623,Detroit,MI,Midwest,Multifamily,193,Active,Property
+NPG-0624,Chicago Residential Property 0624,Chicago,IL,Midwest,Mixed Use,87,Active,Property
+NPG-0625,Raleigh Residential Property 0625,Raleigh,NC,Atlantic,Mixed Use,322,Active,Property
+NPG-0626,Seattle Residential Property 0626,Seattle,WA,West,Multifamily,127,Active,Property
+NPG-0627,Buffalo Residential Property 0627,Buffalo,NY,Northeast,Multifamily,209,Active,Property
+NPG-0628,Newark Residential Property 0628,Newark,NJ,Northeast,Multifamily,157,Active,Property
+NPG-0629,Grand Rapids Residential Property 0629,Grand Rapids,MI,Midwest,Multifamily,178,Active,Property
+NPG-0630,Salem Residential Property 0630,Salem,OR,West,Multifamily,318,Active,Property
+NPG-0631,Colorado Springs Residential Property 0631,Colorado Springs,CO,Mountain,Multifamily,48,Active,Property
+NPG-0632,Hartford Residential Property 0632,Hartford,CT,Northeast,Multifamily,243,Active,Property
+NPG-0633,Baton Rouge Residential Property 0633,Baton Rouge,LA,Gulf,Multifamily,328,Active,Property
+NPG-0634,New Haven Residential Property 0634,New Haven,CT,Northeast,Commercial,316,Active,Property
+NPG-0635,Charlotte Residential Property 0635,Charlotte,NC,Atlantic,Commercial,80,Active,Property
+NPG-0636,Seattle Residential Property 0636,Seattle,WA,West,Multifamily,263,Active,Property
+NPG-0637,Salem Residential Property 0637,Salem,OR,West,Mixed Use,349,Active,Property
+NPG-0638,St. Louis Residential Property 0638,St. Louis,MO,Upper Midwest,Commercial,55,Active,Property
+NPG-0639,Norfolk Residential Property 0639,Norfolk,VA,Atlantic,Commercial,156,Active,Property
+NPG-0640,Worcester Residential Property 0640,Worcester,MA,Northeast,Multifamily,261,Active,Property
+NPG-0641,Cleveland Residential Property 0641,Cleveland,OH,Midwest,Commercial,83,Active,Property
+NPG-0642,Houston Residential Property 0642,Houston,TX,South Central,Multifamily,77,Active,Property
+NPG-0643,Oklahoma City Residential Property 0643,Oklahoma City,OK,South Central,Multifamily,234,Active,Property
+NPG-0644,Rochester Residential Property 0644,Rochester,MN,Upper Midwest,Commercial,202,Active,Property
+NPG-0645,Las Vegas Residential Property 0645,Las Vegas,NV,Mountain,Commercial,42,Active,Property
+NPG-0646,Norfolk Residential Property 0646,Norfolk,VA,Atlantic,Multifamily,178,Active,Property
+NPG-0647,Phoenix Residential Property 0647,Phoenix,AZ,Mountain,Mixed Use,135,Active,Property
+NPG-0648,Norfolk Residential Property 0648,Norfolk,VA,Atlantic,Multifamily,92,Active,Property
+NPG-0649,Salem Residential Property 0649,Salem,OR,West,Multifamily,323,Active,Property
+NPG-0650,Pittsburgh Residential Property 0650,Pittsburgh,PA,Mid Atlantic,Multifamily,237,Active,Property
+NPG-0651,New Orleans Residential Property 0651,New Orleans,LA,Gulf,Multifamily,238,Active,Property
+NPG-0652,Minneapolis Residential Property 0652,Minneapolis,MN,Upper Midwest,Multifamily,332,Active,Property
+NPG-0653,Cleveland Residential Property 0653,Cleveland,OH,Midwest,Multifamily,126,Active,Property
+NPG-0654,Tulsa Residential Property 0654,Tulsa,OK,South Central,Mixed Use,177,Active,Property
+NPG-0655,Phoenix Residential Property 0655,Phoenix,AZ,Mountain,Mixed Use,125,Active,Property
+NPG-0656,Tulsa Residential Property 0656,Tulsa,OK,South Central,Mixed Use,193,Active,Property
+NPG-0657,Salem Residential Property 0657,Salem,OR,West,Multifamily,168,Active,Property
+NPG-0658,Rochester Residential Property 0658,Rochester,MN,Upper Midwest,Multifamily,344,Active,Property
+NPG-0659,Richmond Residential Property 0659,Richmond,VA,Atlantic,Commercial,109,Active,Property
+NPG-0660,Los Angeles Residential Property 0660,Los Angeles,CA,West,Mixed Use,210,Active,Property
+NPG-0661,Tampa Residential Property 0661,Tampa,FL,Southeast,Mixed Use,211,Active,Property
+NPG-0662,Chicago Residential Property 0662,Chicago,IL,Midwest,Commercial,193,Active,Property
+NPG-0663,Philadelphia Residential Property 0663,Philadelphia,PA,Mid Atlantic,Commercial,285,Active,Property
+NPG-0664,Colorado Springs Residential Property 0664,Colorado Springs,CO,Mountain,Commercial,203,Active,Property
+NPG-0665,Rochester Residential Property 0665,Rochester,MN,Upper Midwest,Multifamily,334,Active,Property
+NPG-0666,Tampa Residential Property 0666,Tampa,FL,Southeast,Mixed Use,183,Active,Property
+NPG-0667,Atlanta Residential Property 0667,Atlanta,GA,Southeast,Multifamily,328,Active,Property
+NPG-0668,Hartford Residential Property 0668,Hartford,CT,Northeast,Multifamily,321,Active,Property
+NPG-0669,Rochester Residential Property 0669,Rochester,MN,Upper Midwest,Mixed Use,147,Active,Property
+NPG-0670,Baton Rouge Residential Property 0670,Baton Rouge,LA,Gulf,Mixed Use,249,Active,Property
+NPG-0671,Tucson Residential Property 0671,Tucson,AZ,Mountain,Commercial,163,Active,Property
+NPG-0672,Columbus Residential Property 0672,Columbus,OH,Midwest,Mixed Use,256,Active,Property
+NPG-0673,Salem Residential Property 0673,Salem,OR,West,Mixed Use,346,Active,Property
+NPG-0674,New Haven Residential Property 0674,New Haven,CT,Northeast,Mixed Use,313,Active,Property
+NPG-0675,Boston Residential Property 0675,Boston,MA,Northeast,Multifamily,224,Active,Property
+NPG-0676,Las Vegas Residential Property 0676,Las Vegas,NV,Mountain,Multifamily,221,Active,Property
+NPG-0677,Chicago Residential Property 0677,Chicago,IL,Midwest,Mixed Use,328,Active,Property
+NPG-0678,St. Louis Residential Property 0678,St. Louis,MO,Upper Midwest,Multifamily,260,Active,Property
+NPG-0679,Sacramento Residential Property 0679,Sacramento,CA,West,Multifamily,172,Active,Property
+NPG-0680,Newark Residential Property 0680,Newark,NJ,Northeast,Commercial,268,Active,Property
+NPG-0681,Raleigh Residential Property 0681,Raleigh,NC,Atlantic,Multifamily,341,Active,Property
+NPG-0682,Atlanta Residential Property 0682,Atlanta,GA,Southeast,Multifamily,287,Active,Property
+NPG-0683,New Orleans Residential Property 0683,New Orleans,LA,Gulf,Multifamily,83,Active,Property
+NPG-0684,Minneapolis Residential Property 0684,Minneapolis,MN,Upper Midwest,Commercial,218,Active,Property
+NPG-0685,Tampa Residential Property 0685,Tampa,FL,Southeast,Mixed Use,145,Active,Property
+NPG-0686,Savannah Residential Property 0686,Savannah,GA,Southeast,Mixed Use,89,Active,Property
+NPG-0687,Rochester Residential Property 0687,Rochester,MN,Upper Midwest,Multifamily,203,Active,Property
+NPG-0688,Baton Rouge Residential Property 0688,Baton Rouge,LA,Gulf,Multifamily,98,Active,Property
+NPG-0689,Jacksonville Residential Property 0689,Jacksonville,FL,Southeast,Multifamily,95,Active,Property
+NPG-0690,Minneapolis Residential Property 0690,Minneapolis,MN,Upper Midwest,Multifamily,304,Active,Property
+NPG-0691,Boston Residential Property 0691,Boston,MA,Northeast,Mixed Use,209,Active,Property
+NPG-0692,Richmond Residential Property 0692,Richmond,VA,Atlantic,Multifamily,247,Active,Property
+NPG-0693,Colorado Springs Residential Property 0693,Colorado Springs,CO,Mountain,Multifamily,242,Active,Property
+NPG-0694,Minneapolis Residential Property 0694,Minneapolis,MN,Upper Midwest,Mixed Use,270,Active,Property
+NPG-0695,Charlotte Residential Property 0695,Charlotte,NC,Atlantic,Multifamily,149,Active,Property
+NPG-0696,Oklahoma City Residential Property 0696,Oklahoma City,OK,South Central,Multifamily,335,Active,Property
+NPG-0697,Boston Residential Property 0697,Boston,MA,Northeast,Commercial,227,Active,Property
+NPG-0698,Provo Residential Property 0698,Provo,UT,Mountain,Commercial,98,Active,Property
+NPG-0699,Cleveland Residential Property 0699,Cleveland,OH,Midwest,Commercial,310,Active,Property
+NPG-0700,Pittsburgh Residential Property 0700,Pittsburgh,PA,Mid Atlantic,Multifamily,240,Active,Property
+NPG-0701,Savannah Residential Property 0701,Savannah,GA,Southeast,Multifamily,274,Active,Property
+NPG-0702,Cleveland Residential Property 0702,Cleveland,OH,Midwest,Multifamily,342,Active,Property
+NPG-0703,Columbus Residential Property 0703,Columbus,OH,Midwest,Multifamily,200,Active,Property
+NPG-0704,Austin Residential Property 0704,Austin,TX,South Central,Multifamily,99,Active,Property
+NPG-0705,Atlanta Residential Property 0705,Atlanta,GA,Southeast,Mixed Use,301,Active,Property
+NPG-0706,Columbia Residential Property 0706,Columbia,SC,Atlantic,Mixed Use,334,Active,Property
+NPG-0707,Columbia Residential Property 0707,Columbia,SC,Atlantic,Multifamily,289,Active,Property
+NPG-0708,Boston Residential Property 0708,Boston,MA,Northeast,Commercial,290,Active,Property
+NPG-0709,Phoenix Residential Property 0709,Phoenix,AZ,Mountain,Mixed Use,201,Active,Property
+NPG-0710,Philadelphia Residential Property 0710,Philadelphia,PA,Mid Atlantic,Multifamily,223,Active,Property
+NPG-0711,Albany Residential Property 0711,Albany,NY,Northeast,Mixed Use,139,Active,Property
+NPG-0712,Worcester Residential Property 0712,Worcester,MA,Northeast,Mixed Use,249,Active,Property
+NPG-0713,Charleston Residential Property 0713,Charleston,SC,Atlantic,Multifamily,290,Active,Property
+NPG-0714,Portland Residential Property 0714,Portland,OR,West,Commercial,152,Active,Property
+NPG-0715,Tacoma Residential Property 0715,Tacoma,WA,West,Commercial,155,Active,Property
+NPG-0716,Colorado Springs Residential Property 0716,Colorado Springs,CO,Mountain,Mixed Use,329,Active,Property
+NPG-0717,Boston Residential Property 0717,Boston,MA,Northeast,Multifamily,333,Active,Property
+NPG-0718,Tulsa Residential Property 0718,Tulsa,OK,South Central,Multifamily,317,Active,Property
+NPG-0719,St. Louis Residential Property 0719,St. Louis,MO,Upper Midwest,Multifamily,319,Active,Property
+NPG-0720,Columbia Residential Property 0720,Columbia,SC,Atlantic,Commercial,166,Active,Property
+NPG-0721,Tacoma Residential Property 0721,Tacoma,WA,West,Commercial,174,Active,Property
+NPG-0722,Salem Residential Property 0722,Salem,OR,West,Multifamily,100,Active,Property
+NPG-0723,Provo Residential Property 0723,Provo,UT,Mountain,Multifamily,259,Active,Property
+NPG-0724,Philadelphia Residential Property 0724,Philadelphia,PA,Mid Atlantic,Multifamily,145,Active,Property
+NPG-0725,Tacoma Residential Property 0725,Tacoma,WA,West,Commercial,312,Active,Regional Office
+NPG-0726,Philadelphia Residential Property 0726,Philadelphia,PA,Mid Atlantic,Commercial,205,Active,Property
+NPG-0727,New Orleans Residential Property 0727,New Orleans,LA,Gulf,Multifamily,303,Active,Property
+NPG-0728,Tucson Residential Property 0728,Tucson,AZ,Mountain,Commercial,70,Active,Property
+NPG-0729,Chicago Residential Property 0729,Chicago,IL,Midwest,Multifamily,107,Active,Property
+NPG-0730,Tucson Residential Property 0730,Tucson,AZ,Mountain,Mixed Use,166,Active,Property
+NPG-0731,Albany Residential Property 0731,Albany,NY,Northeast,Commercial,335,Active,Regional Office
+NPG-0732,Springfield Residential Property 0732,Springfield,IL,Midwest,Mixed Use,232,Active,Property
+NPG-0733,Portland Residential Property 0733,Portland,OR,West,Commercial,246,Active,Property
+NPG-0734,Grand Rapids Residential Property 0734,Grand Rapids,MI,Midwest,Mixed Use,272,Active,Property
+NPG-0735,Jacksonville Residential Property 0735,Jacksonville,FL,Southeast,Multifamily,41,Active,Property
+NPG-0736,Rochester Residential Property 0736,Rochester,MN,Upper Midwest,Multifamily,223,Active,Property
+NPG-0737,Worcester Residential Property 0737,Worcester,MA,Northeast,Mixed Use,151,Active,Property
+NPG-0738,Provo Residential Property 0738,Provo,UT,Mountain,Commercial,177,Active,Property
+NPG-0739,New Orleans Residential Property 0739,New Orleans,LA,Gulf,Multifamily,320,Active,Property
+NPG-0740,New Haven Residential Property 0740,New Haven,CT,Northeast,Multifamily,215,Active,Property
+NPG-0741,Seattle Residential Property 0741,Seattle,WA,West,Multifamily,275,Active,Property
+NPG-0742,Las Vegas Residential Property 0742,Las Vegas,NV,Mountain,Mixed Use,265,Active,Property
+NPG-0743,Los Angeles Residential Property 0743,Los Angeles,CA,West,Multifamily,143,Active,Property
+NPG-0744,Springfield Residential Property 0744,Springfield,IL,Midwest,Commercial,121,Active,Property
+NPG-0745,Salem Residential Property 0745,Salem,OR,West,Multifamily,168,Active,Property
+NPG-0746,Atlanta Residential Property 0746,Atlanta,GA,Southeast,Mixed Use,66,Active,Property
+NPG-0747,Springfield Residential Property 0747,Springfield,IL,Midwest,Mixed Use,159,Active,Property
+NPG-0748,Chicago Residential Property 0748,Chicago,IL,Midwest,Multifamily,88,Active,Property
+NPG-0749,Provo Residential Property 0749,Provo,UT,Mountain,Multifamily,79,Active,Property
+NPG-0750,Hartford Residential Property 0750,Hartford,CT,Northeast,Mixed Use,305,Active,Property
+NPG-0751,Sacramento Residential Property 0751,Sacramento,CA,West,Multifamily,215,Active,Property
+NPG-0752,Columbia Residential Property 0752,Columbia,SC,Atlantic,Multifamily,284,Active,Property
+NPG-0753,Austin Residential Property 0753,Austin,TX,South Central,Multifamily,85,Active,Property
+NPG-0754,Reno Residential Property 0754,Reno,NV,Mountain,Commercial,228,Active,Property
+NPG-0755,Tucson Residential Property 0755,Tucson,AZ,Mountain,Multifamily,108,Active,Property
+NPG-0756,Portland Residential Property 0756,Portland,OR,West,Mixed Use,124,Active,Property
+NPG-0757,Atlanta Residential Property 0757,Atlanta,GA,Southeast,Mixed Use,117,Active,Property
+NPG-0758,Pittsburgh Residential Property 0758,Pittsburgh,PA,Mid Atlantic,Multifamily,151,Active,Property
+NPG-0759,Las Vegas Residential Property 0759,Las Vegas,NV,Mountain,Mixed Use,103,Active,Property
+NPG-0760,Savannah Residential Property 0760,Savannah,GA,Southeast,Multifamily,201,Active,Property
+NPG-0761,Austin Residential Property 0761,Austin,TX,South Central,Multifamily,83,Active,Property
+NPG-0762,Worcester Residential Property 0762,Worcester,MA,Northeast,Commercial,53,Active,Property
+NPG-0763,Salt Lake City Residential Property 0763,Salt Lake City,UT,Mountain,Commercial,240,Active,Property
+NPG-0764,Chicago Residential Property 0764,Chicago,IL,Midwest,Mixed Use,162,Active,Property
+NPG-0765,Charlotte Residential Property 0765,Charlotte,NC,Atlantic,Mixed Use,163,Active,Property
+NPG-0766,Chicago Residential Property 0766,Chicago,IL,Midwest,Multifamily,310,Active,Property
+NPG-0767,Savannah Residential Property 0767,Savannah,GA,Southeast,Mixed Use,107,Active,Property
+NPG-0768,New Haven Residential Property 0768,New Haven,CT,Northeast,Multifamily,227,Active,Property
+NPG-0769,St. Louis Residential Property 0769,St. Louis,MO,Upper Midwest,Multifamily,77,Active,Property
+NPG-0770,Hartford Residential Property 0770,Hartford,CT,Northeast,Commercial,47,Active,Property
+NPG-0771,Salt Lake City Residential Property 0771,Salt Lake City,UT,Mountain,Mixed Use,70,Active,Property
+NPG-0772,Trenton Residential Property 0772,Trenton,NJ,Northeast,Mixed Use,296,Active,Property
+NPG-0773,Charleston Residential Property 0773,Charleston,SC,Atlantic,Multifamily,82,Active,Property
+NPG-0774,Oklahoma City Residential Property 0774,Oklahoma City,OK,South Central,Multifamily,198,Active,Property
+NPG-0775,Newark Residential Property 0775,Newark,NJ,Northeast,Commercial,119,Active,Property
+NPG-0776,Charlotte Residential Property 0776,Charlotte,NC,Atlantic,Mixed Use,198,Active,Property
+NPG-0777,Minneapolis Residential Property 0777,Minneapolis,MN,Upper Midwest,Multifamily,69,Active,Property
+NPG-0778,Salem Residential Property 0778,Salem,OR,West,Mixed Use,99,Active,Property
+NPG-0779,Philadelphia Residential Property 0779,Philadelphia,PA,Mid Atlantic,Multifamily,198,Active,Property
+NPG-0780,Las Vegas Residential Property 0780,Las Vegas,NV,Mountain,Multifamily,110,Active,Property
+NPG-0781,Colorado Springs Residential Property 0781,Colorado Springs,CO,Mountain,Commercial,217,Active,Property
+NPG-0782,Colorado Springs Residential Property 0782,Colorado Springs,CO,Mountain,Commercial,104,Active,Property
+NPG-0783,Minneapolis Residential Property 0783,Minneapolis,MN,Upper Midwest,Commercial,55,Active,Property
+NPG-0784,Charleston Residential Property 0784,Charleston,SC,Atlantic,Multifamily,308,Active,Property
+NPG-0785,Oklahoma City Residential Property 0785,Oklahoma City,OK,South Central,Mixed Use,294,Active,Property
+NPG-0786,Trenton Residential Property 0786,Trenton,NJ,Northeast,Mixed Use,68,Active,Property
+NPG-0787,Hartford Residential Property 0787,Hartford,CT,Northeast,Multifamily,228,Active,Property
+NPG-0788,Oklahoma City Residential Property 0788,Oklahoma City,OK,South Central,Multifamily,333,Active,Property
+NPG-0789,Houston Residential Property 0789,Houston,TX,South Central,Multifamily,300,Active,Property
+NPG-0790,Seattle Residential Property 0790,Seattle,WA,West,Multifamily,165,Active,Property
+NPG-0791,Buffalo Residential Property 0791,Buffalo,NY,Northeast,Multifamily,236,Active,Property
+NPG-0792,Denver Residential Property 0792,Denver,CO,Mountain,Mixed Use,323,Active,Property
+NPG-0793,Austin Residential Property 0793,Austin,TX,South Central,Mixed Use,167,Active,Property
+NPG-0794,Rochester Residential Property 0794,Rochester,MN,Upper Midwest,Multifamily,178,Active,Property
+NPG-0795,New Haven Residential Property 0795,New Haven,CT,Northeast,Multifamily,101,Active,Property
+NPG-0796,Denver Residential Property 0796,Denver,CO,Mountain,Multifamily,304,Active,Property
+NPG-0797,Charlotte Residential Property 0797,Charlotte,NC,Atlantic,Commercial,278,Active,Property
+NPG-0798,St. Louis Residential Property 0798,St. Louis,MO,Upper Midwest,Multifamily,207,Active,Property
+NPG-0799,Worcester Residential Property 0799,Worcester,MA,Northeast,Commercial,44,Active,Property
+NPG-0800,Provo Residential Property 0800,Provo,UT,Mountain,Commercial,328,Active,Property
+NPG-0801,Minneapolis Residential Property 0801,Minneapolis,MN,Upper Midwest,Commercial,277,Active,Property
+NPG-0802,New Haven Residential Property 0802,New Haven,CT,Northeast,Multifamily,140,Active,Property
+NPG-0803,Phoenix Residential Property 0803,Phoenix,AZ,Mountain,Multifamily,249,Active,Property
+NPG-0804,Houston Residential Property 0804,Houston,TX,South Central,Multifamily,217,Active,Property
+NPG-0805,Orlando Residential Property 0805,Orlando,FL,Southeast,Commercial,232,Active,Property
+NPG-0806,Las Vegas Residential Property 0806,Las Vegas,NV,Mountain,Multifamily,311,Active,Property
+NPG-0807,Charleston Residential Property 0807,Charleston,SC,Atlantic,Multifamily,70,Active,Property
+NPG-0808,Grand Rapids Residential Property 0808,Grand Rapids,MI,Midwest,Multifamily,87,Active,Property
+NPG-0809,Houston Residential Property 0809,Houston,TX,South Central,Commercial,251,Active,Property
+NPG-0810,Richmond Residential Property 0810,Richmond,VA,Atlantic,Multifamily,337,Active,Property
+NPG-0811,Newark Residential Property 0811,Newark,NJ,Northeast,Multifamily,241,Active,Property
+NPG-0812,Hartford Residential Property 0812,Hartford,CT,Northeast,Multifamily,262,Active,Property
+NPG-0813,Austin Residential Property 0813,Austin,TX,South Central,Commercial,173,Active,Property
+NPG-0814,Raleigh Residential Property 0814,Raleigh,NC,Atlantic,Mixed Use,202,Active,Property
+NPG-0815,Oklahoma City Residential Property 0815,Oklahoma City,OK,South Central,Multifamily,78,Active,Property
+NPG-0816,Phoenix Residential Property 0816,Phoenix,AZ,Mountain,Multifamily,119,Active,Property
+NPG-0817,Colorado Springs Residential Property 0817,Colorado Springs,CO,Mountain,Commercial,278,Active,Property
+NPG-0818,Columbia Residential Property 0818,Columbia,SC,Atlantic,Commercial,314,Active,Property
+NPG-0819,Kansas City Residential Property 0819,Kansas City,MO,Upper Midwest,Commercial,271,Active,Property
+NPG-0820,Norfolk Residential Property 0820,Norfolk,VA,Atlantic,Multifamily,101,Active,Property
+NPG-0821,Colorado Springs Residential Property 0821,Colorado Springs,CO,Mountain,Multifamily,348,Active,Property
+NPG-0822,Provo Residential Property 0822,Provo,UT,Mountain,Multifamily,115,Active,Property
+NPG-0823,Detroit Residential Property 0823,Detroit,MI,Midwest,Mixed Use,222,Active,Property
+NPG-0824,Newark Residential Property 0824,Newark,NJ,Northeast,Commercial,193,Active,Property
+NPG-0825,Denver Residential Property 0825,Denver,CO,Mountain,Mixed Use,247,Active,Property
+NPG-0826,Boston Residential Property 0826,Boston,MA,Northeast,Mixed Use,88,Active,Property
+NPG-0827,Las Vegas Residential Property 0827,Las Vegas,NV,Mountain,Multifamily,102,Active,Property
+NPG-0828,Seattle Residential Property 0828,Seattle,WA,West,Multifamily,106,Active,Property
+NPG-0829,Raleigh Residential Property 0829,Raleigh,NC,Atlantic,Commercial,83,Active,Property
+NPG-0830,Portland Residential Property 0830,Portland,OR,West,Multifamily,73,Active,Property
+NPG-0831,Springfield Residential Property 0831,Springfield,IL,Midwest,Multifamily,105,Active,Property
+NPG-0832,Orlando Residential Property 0832,Orlando,FL,Southeast,Mixed Use,61,Active,Property
+NPG-0833,Seattle Residential Property 0833,Seattle,WA,West,Mixed Use,333,Active,Property
+NPG-0834,Rochester Residential Property 0834,Rochester,MN,Upper Midwest,Multifamily,294,Active,Property
+NPG-0835,Raleigh Residential Property 0835,Raleigh,NC,Atlantic,Commercial,128,Active,Property
+NPG-0836,Salt Lake City Residential Property 0836,Salt Lake City,UT,Mountain,Commercial,180,Active,Property
+NPG-0837,Richmond Residential Property 0837,Richmond,VA,Atlantic,Multifamily,57,Active,Property
+NPG-0838,Springfield Residential Property 0838,Springfield,IL,Midwest,Mixed Use,295,Active,Property
+NPG-0839,Worcester Residential Property 0839,Worcester,MA,Northeast,Multifamily,71,Active,Property
+NPG-0840,Tulsa Residential Property 0840,Tulsa,OK,South Central,Mixed Use,110,Active,Property
+NPG-0841,Salt Lake City Residential Property 0841,Salt Lake City,UT,Mountain,Multifamily,318,Active,Property
+NPG-0842,Raleigh Residential Property 0842,Raleigh,NC,Atlantic,Mixed Use,285,Active,Property
+NPG-0843,Savannah Residential Property 0843,Savannah,GA,Southeast,Commercial,238,Active,Property
+NPG-0844,Denver Residential Property 0844,Denver,CO,Mountain,Multifamily,203,Active,Property
+NPG-0845,Los Angeles Residential Property 0845,Los Angeles,CA,West,Mixed Use,69,Active,Property
+NPG-0846,Trenton Residential Property 0846,Trenton,NJ,Northeast,Multifamily,339,Active,Property
+NPG-0847,Denver Residential Property 0847,Denver,CO,Mountain,Multifamily,166,Active,Property
+NPG-0848,Oklahoma City Residential Property 0848,Oklahoma City,OK,South Central,Mixed Use,152,Active,Property
+NPG-0849,Atlanta Residential Property 0849,Atlanta,GA,Southeast,Multifamily,130,Active,Property
+NPG-0850,New Haven Residential Property 0850,New Haven,CT,Northeast,Multifamily,223,Active,Property
+NPG-0851,Grand Rapids Residential Property 0851,Grand Rapids,MI,Midwest,Multifamily,330,Active,Property
+NPG-0852,Hartford Residential Property 0852,Hartford,CT,Northeast,Commercial,292,Active,Property
+NPG-0853,Colorado Springs Residential Property 0853,Colorado Springs,CO,Mountain,Multifamily,59,Active,Property
+NPG-0854,Seattle Residential Property 0854,Seattle,WA,West,Multifamily,348,Active,Property
+NPG-0855,San Diego Residential Property 0855,San Diego,CA,West,Multifamily,284,Active,Property
+NPG-0856,Jacksonville Residential Property 0856,Jacksonville,FL,Southeast,Multifamily,143,Active,Property
+NPG-0857,Jacksonville Residential Property 0857,Jacksonville,FL,Southeast,Commercial,130,Active,Property
+NPG-0858,Seattle Residential Property 0858,Seattle,WA,West,Multifamily,115,Active,Property
+NPG-0859,Kansas City Residential Property 0859,Kansas City,MO,Upper Midwest,Commercial,309,Active,Regional Office
+NPG-0860,Salem Residential Property 0860,Salem,OR,West,Multifamily,242,Active,Property
+NPG-0861,Tampa Residential Property 0861,Tampa,FL,Southeast,Multifamily,205,Active,Property
+NPG-0862,Colorado Springs Residential Property 0862,Colorado Springs,CO,Mountain,Commercial,289,Active,Property
+NPG-0863,Colorado Springs Residential Property 0863,Colorado Springs,CO,Mountain,Multifamily,154,Active,Property
+NPG-0864,Raleigh Residential Property 0864,Raleigh,NC,Atlantic,Multifamily,190,Active,Property
+NPG-0865,Denver Residential Property 0865,Denver,CO,Mountain,Mixed Use,333,Active,Property
+NPG-0866,Kansas City Residential Property 0866,Kansas City,MO,Upper Midwest,Commercial,133,Active,Property
+NPG-0867,Philadelphia Residential Property 0867,Philadelphia,PA,Mid Atlantic,Multifamily,329,Active,Property
+NPG-0868,Albany Residential Property 0868,Albany,NY,Northeast,Multifamily,209,Active,Property
+NPG-0869,Austin Residential Property 0869,Austin,TX,South Central,Multifamily,203,Active,Property
+NPG-0870,Chicago Residential Property 0870,Chicago,IL,Midwest,Mixed Use,211,Active,Property
+NPG-0871,Los Angeles Residential Property 0871,Los Angeles,CA,West,Multifamily,147,Active,Property
+NPG-0872,Tampa Residential Property 0872,Tampa,FL,Southeast,Multifamily,219,Active,Property
+NPG-0873,Las Vegas Residential Property 0873,Las Vegas,NV,Mountain,Mixed Use,64,Active,Property
+NPG-0874,Norfolk Residential Property 0874,Norfolk,VA,Atlantic,Mixed Use,125,Active,Property
+NPG-0875,Buffalo Residential Property 0875,Buffalo,NY,Northeast,Mixed Use,219,Active,Property
+NPG-0876,Reno Residential Property 0876,Reno,NV,Mountain,Multifamily,335,Active,Property
+NPG-0877,Colorado Springs Residential Property 0877,Colorado Springs,CO,Mountain,Multifamily,77,Active,Property
+NPG-0878,Baton Rouge Residential Property 0878,Baton Rouge,LA,Gulf,Commercial,203,Active,Property
+NPG-0879,Las Vegas Residential Property 0879,Las Vegas,NV,Mountain,Multifamily,215,Active,Property
+NPG-0880,Charlotte Residential Property 0880,Charlotte,NC,Atlantic,Multifamily,78,Active,Property
+NPG-0881,Jacksonville Residential Property 0881,Jacksonville,FL,Southeast,Multifamily,287,Active,Property
+NPG-0882,Columbia Residential Property 0882,Columbia,SC,Atlantic,Mixed Use,350,Active,Property
+NPG-0883,Denver Residential Property 0883,Denver,CO,Mountain,Commercial,91,Active,Property
+NPG-0884,Salt Lake City Residential Property 0884,Salt Lake City,UT,Mountain,Commercial,249,Active,Property
+NPG-0885,Cleveland Residential Property 0885,Cleveland,OH,Midwest,Multifamily,192,Active,Property
+NPG-0886,Las Vegas Residential Property 0886,Las Vegas,NV,Mountain,Mixed Use,241,Active,Property
+NPG-0887,Phoenix Residential Property 0887,Phoenix,AZ,Mountain,Multifamily,224,Active,Property
+NPG-0888,Columbia Residential Property 0888,Columbia,SC,Atlantic,Mixed Use,190,Active,Property
+NPG-0889,Salt Lake City Residential Property 0889,Salt Lake City,UT,Mountain,Multifamily,53,Active,Property
+NPG-0890,Colorado Springs Residential Property 0890,Colorado Springs,CO,Mountain,Mixed Use,81,Active,Property
+NPG-0891,Reno Residential Property 0891,Reno,NV,Mountain,Mixed Use,243,Active,Property
+NPG-0892,Buffalo Residential Property 0892,Buffalo,NY,Northeast,Mixed Use,86,Active,Property
+NPG-0893,Colorado Springs Residential Property 0893,Colorado Springs,CO,Mountain,Commercial,235,Active,Property
+NPG-0894,Colorado Springs Residential Property 0894,Colorado Springs,CO,Mountain,Commercial,62,Active,Property
+NPG-0895,Norfolk Residential Property 0895,Norfolk,VA,Atlantic,Multifamily,174,Active,Property
+NPG-0896,Oklahoma City Residential Property 0896,Oklahoma City,OK,South Central,Multifamily,117,Active,Property
+NPG-0897,Salem Residential Property 0897,Salem,OR,West,Mixed Use,317,Active,Property
+NPG-0898,Kansas City Residential Property 0898,Kansas City,MO,Upper Midwest,Multifamily,323,Active,Property
+NPG-0899,Raleigh Residential Property 0899,Raleigh,NC,Atlantic,Mixed Use,314,Active,Property
+NPG-0900,Hartford Residential Property 0900,Hartford,CT,Northeast,Commercial,283,Active,Property
+NPG-0901,Salem Residential Property 0901,Salem,OR,West,Multifamily,57,Active,Property
+NPG-0902,Reno Residential Property 0902,Reno,NV,Mountain,Multifamily,128,Active,Property
+NPG-0903,Salt Lake City Residential Property 0903,Salt Lake City,UT,Mountain,Multifamily,104,Active,Property
+NPG-0904,Columbia Residential Property 0904,Columbia,SC,Atlantic,Multifamily,262,Active,Property
+NPG-0905,Chicago Residential Property 0905,Chicago,IL,Midwest,Commercial,344,Active,Regional Office
+NPG-0906,Jacksonville Residential Property 0906,Jacksonville,FL,Southeast,Multifamily,74,Active,Property
+NPG-0907,Raleigh Residential Property 0907,Raleigh,NC,Atlantic,Commercial,322,Active,Property
+NPG-0908,Tulsa Residential Property 0908,Tulsa,OK,South Central,Mixed Use,46,Active,Property
+NPG-0909,Reno Residential Property 0909,Reno,NV,Mountain,Multifamily,116,Active,Property
+NPG-0910,Hartford Residential Property 0910,Hartford,CT,Northeast,Multifamily,94,Active,Property
+NPG-0911,New Orleans Residential Property 0911,New Orleans,LA,Gulf,Commercial,250,Active,Property
+NPG-0912,Raleigh Residential Property 0912,Raleigh,NC,Atlantic,Mixed Use,332,Active,Property
+NPG-0913,Seattle Residential Property 0913,Seattle,WA,West,Mixed Use,181,Active,Property
+NPG-0914,Tucson Residential Property 0914,Tucson,AZ,Mountain,Mixed Use,59,Active,Property
+NPG-0915,Jacksonville Residential Property 0915,Jacksonville,FL,Southeast,Multifamily,161,Active,Property
+NPG-0916,Rochester Residential Property 0916,Rochester,MN,Upper Midwest,Commercial,177,Active,Property
+NPG-0917,Los Angeles Residential Property 0917,Los Angeles,CA,West,Commercial,195,Active,Property
+NPG-0918,Tulsa Residential Property 0918,Tulsa,OK,South Central,Multifamily,90,Active,Property
+NPG-0919,Tucson Residential Property 0919,Tucson,AZ,Mountain,Commercial,266,Active,Property
+NPG-0920,Tulsa Residential Property 0920,Tulsa,OK,South Central,Multifamily,349,Active,Property
+NPG-0921,Provo Residential Property 0921,Provo,UT,Mountain,Mixed Use,148,Active,Property
+NPG-0922,Rochester Residential Property 0922,Rochester,MN,Upper Midwest,Commercial,304,Active,Property
+NPG-0923,Seattle Residential Property 0923,Seattle,WA,West,Commercial,73,Active,Property
+NPG-0924,Grand Rapids Residential Property 0924,Grand Rapids,MI,Midwest,Multifamily,109,Active,Property
+NPG-0925,Denver Residential Property 0925,Denver,CO,Mountain,Multifamily,142,Active,Property
+NPG-0926,Dallas Residential Property 0926,Dallas,TX,South Central,Multifamily,273,Active,Property
+NPG-0927,Atlanta Residential Property 0927,Atlanta,GA,Southeast,Commercial,180,Active,Property
+NPG-0928,Norfolk Residential Property 0928,Norfolk,VA,Atlantic,Multifamily,103,Active,Property
+NPG-0929,Austin Residential Property 0929,Austin,TX,South Central,Mixed Use,290,Active,Property
+NPG-0930,Colorado Springs Residential Property 0930,Colorado Springs,CO,Mountain,Commercial,340,Active,Property
+NPG-0931,Atlanta Residential Property 0931,Atlanta,GA,Southeast,Multifamily,172,Active,Property
+NPG-0932,Baton Rouge Residential Property 0932,Baton Rouge,LA,Gulf,Multifamily,237,Active,Property
+NPG-0933,Denver Residential Property 0933,Denver,CO,Mountain,Multifamily,153,Active,Property
+NPG-0934,Columbus Residential Property 0934,Columbus,OH,Midwest,Mixed Use,177,Active,Property
+NPG-0935,Newark Residential Property 0935,Newark,NJ,Northeast,Mixed Use,44,Active,Property
+NPG-0936,Phoenix Residential Property 0936,Phoenix,AZ,Mountain,Multifamily,347,Active,Property
+NPG-0937,Austin Residential Property 0937,Austin,TX,South Central,Commercial,196,Active,Property
+NPG-0938,Charleston Residential Property 0938,Charleston,SC,Atlantic,Mixed Use,218,Active,Property
+NPG-0939,Oklahoma City Residential Property 0939,Oklahoma City,OK,South Central,Commercial,278,Active,Property
+NPG-0940,Cleveland Residential Property 0940,Cleveland,OH,Midwest,Multifamily,339,Active,Property
+NPG-0941,San Diego Residential Property 0941,San Diego,CA,West,Commercial,231,Active,Property
+NPG-0942,Baton Rouge Residential Property 0942,Baton Rouge,LA,Gulf,Multifamily,286,Active,Property
+NPG-0943,Tampa Residential Property 0943,Tampa,FL,Southeast,Commercial,206,Active,Property
+NPG-0944,Tulsa Residential Property 0944,Tulsa,OK,South Central,Multifamily,136,Active,Property
+NPG-0945,Newark Residential Property 0945,Newark,NJ,Northeast,Mixed Use,69,Active,Property
+NPG-0946,Cleveland Residential Property 0946,Cleveland,OH,Midwest,Multifamily,111,Active,Property
+NPG-0947,Springfield Residential Property 0947,Springfield,IL,Midwest,Commercial,191,Active,Property
+NPG-0948,Charleston Residential Property 0948,Charleston,SC,Atlantic,Multifamily,238,Active,Property
+NPG-0949,Hartford Residential Property 0949,Hartford,CT,Northeast,Multifamily,215,Active,Property
+NPG-0950,Cleveland Residential Property 0950,Cleveland,OH,Midwest,Commercial,223,Active,Property
+NPG-0951,Denver Residential Property 0951,Denver,CO,Mountain,Multifamily,190,Active,Property
+NPG-0952,Albany Residential Property 0952,Albany,NY,Northeast,Multifamily,172,Active,Property
+NPG-0953,Cleveland Residential Property 0953,Cleveland,OH,Midwest,Multifamily,85,Active,Property
+NPG-0954,Atlanta Residential Property 0954,Atlanta,GA,Southeast,Mixed Use,197,Active,Property
+NPG-0955,Tampa Residential Property 0955,Tampa,FL,Southeast,Commercial,173,Active,Property
+NPG-0956,Richmond Residential Property 0956,Richmond,VA,Atlantic,Multifamily,280,Active,Property
+NPG-0957,Chicago Residential Property 0957,Chicago,IL,Midwest,Multifamily,281,Active,Property
+NPG-0958,Newark Residential Property 0958,Newark,NJ,Northeast,Commercial,235,Active,Property
+NPG-0959,Columbia Residential Property 0959,Columbia,SC,Atlantic,Multifamily,117,Active,Property
+NPG-0960,Provo Residential Property 0960,Provo,UT,Mountain,Mixed Use,249,Active,Property
+NPG-0961,Tucson Residential Property 0961,Tucson,AZ,Mountain,Multifamily,132,Active,Property
+NPG-0962,Buffalo Residential Property 0962,Buffalo,NY,Northeast,Commercial,130,Active,Property
+NPG-0963,Chicago Residential Property 0963,Chicago,IL,Midwest,Mixed Use,42,Active,Property
+NPG-0964,Oklahoma City Residential Property 0964,Oklahoma City,OK,South Central,Multifamily,126,Active,Property
+NPG-0965,Albany Residential Property 0965,Albany,NY,Northeast,Mixed Use,106,Active,Property
+NPG-0966,Springfield Residential Property 0966,Springfield,IL,Midwest,Mixed Use,246,Active,Property
+NPG-0967,Buffalo Residential Property 0967,Buffalo,NY,Northeast,Multifamily,42,Active,Property
+NPG-0968,Boston Residential Property 0968,Boston,MA,Northeast,Multifamily,231,Active,Property
+NPG-0969,Jacksonville Residential Property 0969,Jacksonville,FL,Southeast,Multifamily,137,Active,Property
+NPG-0970,Columbus Residential Property 0970,Columbus,OH,Midwest,Multifamily,167,Active,Property
+NPG-0971,Grand Rapids Residential Property 0971,Grand Rapids,MI,Midwest,Multifamily,199,Active,Property
+NPG-0972,Reno Residential Property 0972,Reno,NV,Mountain,Commercial,297,Active,Property
+NPG-0973,Denver Residential Property 0973,Denver,CO,Mountain,Commercial,63,Active,Property
+NPG-0974,New Orleans Residential Property 0974,New Orleans,LA,Gulf,Commercial,306,Active,Regional Office
+NPG-0975,Columbia Residential Property 0975,Columbia,SC,Atlantic,Mixed Use,215,Active,Property
+NPG-0976,Atlanta Residential Property 0976,Atlanta,GA,Southeast,Mixed Use,124,Active,Property
+NPG-0977,Sacramento Residential Property 0977,Sacramento,CA,West,Multifamily,154,Active,Property
+NPG-0978,Salt Lake City Residential Property 0978,Salt Lake City,UT,Mountain,Multifamily,341,Active,Property
+NPG-0979,Reno Residential Property 0979,Reno,NV,Mountain,Mixed Use,59,Active,Property
+NPG-0980,Springfield Residential Property 0980,Springfield,IL,Midwest,Multifamily,313,Active,Property
+NPG-0981,Philadelphia Residential Property 0981,Philadelphia,PA,Mid Atlantic,Multifamily,95,Active,Property
+NPG-0982,Seattle Residential Property 0982,Seattle,WA,West,Mixed Use,253,Active,Property
+NPG-0983,Charlotte Residential Property 0983,Charlotte,NC,Atlantic,Commercial,320,Active,Property
+NPG-0984,Albany Residential Property 0984,Albany,NY,Northeast,Multifamily,145,Active,Property
+NPG-0985,New Orleans Residential Property 0985,New Orleans,LA,Gulf,Commercial,91,Active,Property
+NPG-0986,Philadelphia Residential Property 0986,Philadelphia,PA,Mid Atlantic,Multifamily,254,Active,Property
+NPG-0987,Newark Residential Property 0987,Newark,NJ,Northeast,Multifamily,184,Active,Property
+NPG-0988,Reno Residential Property 0988,Reno,NV,Mountain,Multifamily,141,Active,Property
+NPG-0989,St. Louis Residential Property 0989,St. Louis,MO,Upper Midwest,Multifamily,307,Active,Property
+NPG-0990,Savannah Residential Property 0990,Savannah,GA,Southeast,Multifamily,191,Active,Property
+NPG-0991,Tacoma Residential Property 0991,Tacoma,WA,West,Mixed Use,146,Active,Property
+NPG-0992,Orlando Residential Property 0992,Orlando,FL,Southeast,Multifamily,41,Active,Property
+NPG-0993,Columbus Residential Property 0993,Columbus,OH,Midwest,Mixed Use,96,Active,Property
+NPG-0994,Phoenix Residential Property 0994,Phoenix,AZ,Mountain,Multifamily,301,Active,Property
+NPG-0995,Minneapolis Residential Property 0995,Minneapolis,MN,Upper Midwest,Multifamily,171,Active,Property
+NPG-0996,Norfolk Residential Property 0996,Norfolk,VA,Atlantic,Mixed Use,175,Active,Property
+NPG-0997,Seattle Residential Property 0997,Seattle,WA,West,Multifamily,129,Active,Property
+NPG-0998,New Orleans Residential Property 0998,New Orleans,LA,Gulf,Mixed Use,200,Active,Property
+NPG-0999,Minneapolis Residential Property 0999,Minneapolis,MN,Upper Midwest,Multifamily,88,Active,Property
+NPG-1000,Sacramento Residential Property 1000,Sacramento,CA,West,Commercial,127,Active,Property
+NPG-1001,Savannah Residential Property 1001,Savannah,GA,Southeast,Multifamily,177,Active,Property
+NPG-1002,Savannah Residential Property 1002,Savannah,GA,Southeast,Multifamily,133,Active,Property
+NPG-1003,Raleigh Residential Property 1003,Raleigh,NC,Atlantic,Commercial,273,Active,Property
+NPG-1004,Raleigh Residential Property 1004,Raleigh,NC,Atlantic,Multifamily,255,Active,Property
+NPG-1005,Las Vegas Residential Property 1005,Las Vegas,NV,Mountain,Multifamily,70,Active,Property
+NPG-1006,Reno Residential Property 1006,Reno,NV,Mountain,Mixed Use,342,Active,Property
+NPG-1007,New Haven Residential Property 1007,New Haven,CT,Northeast,Mixed Use,132,Active,Property
+NPG-1008,St. Louis Residential Property 1008,St. Louis,MO,Upper Midwest,Multifamily,54,Active,Property
+NPG-1009,Buffalo Residential Property 1009,Buffalo,NY,Northeast,Mixed Use,97,Active,Property
+NPG-1010,Richmond Residential Property 1010,Richmond,VA,Atlantic,Commercial,72,Active,Property
+NPG-1011,Springfield Residential Property 1011,Springfield,IL,Midwest,Multifamily,46,Active,Property
+NPG-1012,Cleveland Residential Property 1012,Cleveland,OH,Midwest,Multifamily,305,Active,Property
+NPG-1013,Columbia Residential Property 1013,Columbia,SC,Atlantic,Commercial,286,Active,Property
+NPG-1014,Cleveland Residential Property 1014,Cleveland,OH,Midwest,Multifamily,116,Active,Property
+NPG-1015,San Diego Residential Property 1015,San Diego,CA,West,Mixed Use,120,Active,Property
+NPG-1016,Albany Residential Property 1016,Albany,NY,Northeast,Mixed Use,78,Active,Property
+NPG-1017,Orlando Residential Property 1017,Orlando,FL,Southeast,Commercial,209,Active,Property
+NPG-1018,Seattle Residential Property 1018,Seattle,WA,West,Mixed Use,321,Active,Property
+NPG-1019,Charlotte Residential Property 1019,Charlotte,NC,Atlantic,Mixed Use,80,Active,Property
+NPG-1020,Norfolk Residential Property 1020,Norfolk,VA,Atlantic,Mixed Use,85,Active,Property
+NPG-1021,Norfolk Residential Property 1021,Norfolk,VA,Atlantic,Mixed Use,100,Active,Property
+NPG-1022,Minneapolis Residential Property 1022,Minneapolis,MN,Upper Midwest,Mixed Use,92,Active,Property
+NPG-1023,Columbia Residential Property 1023,Columbia,SC,Atlantic,Multifamily,325,Active,Property
+NPG-1024,Salem Residential Property 1024,Salem,OR,West,Multifamily,300,Active,Property
+NPG-1025,Springfield Residential Property 1025,Springfield,IL,Midwest,Commercial,214,Active,Property
+NPG-1026,Seattle Residential Property 1026,Seattle,WA,West,Commercial,272,Active,Property
+NPG-1027,Worcester Residential Property 1027,Worcester,MA,Northeast,Mixed Use,226,Active,Property
+NPG-1028,Las Vegas Residential Property 1028,Las Vegas,NV,Mountain,Multifamily,153,Active,Property
+NPG-1029,Tampa Residential Property 1029,Tampa,FL,Southeast,Commercial,189,Active,Property
+NPG-1030,Detroit Residential Property 1030,Detroit,MI,Midwest,Multifamily,63,Active,Property
+NPG-1031,Albany Residential Property 1031,Albany,NY,Northeast,Multifamily,249,Active,Property
+NPG-1032,Oklahoma City Residential Property 1032,Oklahoma City,OK,South Central,Multifamily,136,Active,Property
+NPG-1033,Charlotte Residential Property 1033,Charlotte,NC,Atlantic,Multifamily,274,Active,Property
+NPG-1034,Grand Rapids Residential Property 1034,Grand Rapids,MI,Midwest,Mixed Use,95,Active,Property
+NPG-1035,Seattle Residential Property 1035,Seattle,WA,West,Mixed Use,270,Active,Property
+NPG-1036,Columbus Residential Property 1036,Columbus,OH,Midwest,Multifamily,295,Active,Property
+NPG-1037,Newark Residential Property 1037,Newark,NJ,Northeast,Mixed Use,323,Active,Property
+NPG-1038,New Haven Residential Property 1038,New Haven,CT,Northeast,Multifamily,300,Active,Property
+NPG-1039,Detroit Residential Property 1039,Detroit,MI,Midwest,Multifamily,105,Active,Property
+NPG-1040,Raleigh Residential Property 1040,Raleigh,NC,Atlantic,Mixed Use,298,Active,Property
+NPG-1041,Columbia Residential Property 1041,Columbia,SC,Atlantic,Mixed Use,180,Active,Property
+NPG-1042,Tampa Residential Property 1042,Tampa,FL,Southeast,Multifamily,271,Active,Property
+NPG-1043,Tucson Residential Property 1043,Tucson,AZ,Mountain,Commercial,348,Active,Regional Office
+NPG-1044,Grand Rapids Residential Property 1044,Grand Rapids,MI,Midwest,Multifamily,323,Active,Property
+NPG-1045,Salt Lake City Residential Property 1045,Salt Lake City,UT,Mountain,Commercial,188,Active,Property
+NPG-1046,Columbus Residential Property 1046,Columbus,OH,Midwest,Commercial,131,Active,Property
+NPG-1047,Detroit Residential Property 1047,Detroit,MI,Midwest,Mixed Use,220,Active,Property
+NPG-1048,New Haven Residential Property 1048,New Haven,CT,Northeast,Commercial,313,Active,Property
+NPG-1049,Columbia Residential Property 1049,Columbia,SC,Atlantic,Multifamily,307,Active,Property
+NPG-1050,Los Angeles Residential Property 1050,Los Angeles,CA,West,Multifamily,114,Active,Property
+NPG-1051,Columbus Residential Property 1051,Columbus,OH,Midwest,Commercial,142,Active,Property
+NPG-1052,Kansas City Residential Property 1052,Kansas City,MO,Upper Midwest,Commercial,186,Active,Property
+NPG-1053,Phoenix Residential Property 1053,Phoenix,AZ,Mountain,Multifamily,191,Active,Property
+NPG-1054,Kansas City Residential Property 1054,Kansas City,MO,Upper Midwest,Mixed Use,223,Active,Property
+NPG-1055,Las Vegas Residential Property 1055,Las Vegas,NV,Mountain,Mixed Use,327,Active,Property
+NPG-1056,Houston Residential Property 1056,Houston,TX,South Central,Multifamily,187,Active,Property
+NPG-1057,Raleigh Residential Property 1057,Raleigh,NC,Atlantic,Commercial,253,Active,Property
+NPG-1058,Boston Residential Property 1058,Boston,MA,Northeast,Commercial,46,Active,Property
+NPG-1059,Provo Residential Property 1059,Provo,UT,Mountain,Commercial,155,Active,Property
+NPG-1060,Kansas City Residential Property 1060,Kansas City,MO,Upper Midwest,Commercial,139,Active,Property
+NPG-1061,Richmond Residential Property 1061,Richmond,VA,Atlantic,Multifamily,78,Active,Property
+NPG-1062,Denver Residential Property 1062,Denver,CO,Mountain,Multifamily,233,Active,Property
+NPG-1063,Charleston Residential Property 1063,Charleston,SC,Atlantic,Commercial,324,Active,Regional Office
+NPG-1064,Phoenix Residential Property 1064,Phoenix,AZ,Mountain,Commercial,339,Active,Property
+NPG-1065,Los Angeles Residential Property 1065,Los Angeles,CA,West,Multifamily,278,Active,Property
+NPG-1066,Seattle Residential Property 1066,Seattle,WA,West,Multifamily,205,Active,Property
+NPG-1067,St. Louis Residential Property 1067,St. Louis,MO,Upper Midwest,Commercial,291,Active,Property
+NPG-1068,Salem Residential Property 1068,Salem,OR,West,Multifamily,309,Active,Property
+NPG-1069,Denver Residential Property 1069,Denver,CO,Mountain,Multifamily,298,Active,Property
+NPG-1070,Charleston Residential Property 1070,Charleston,SC,Atlantic,Commercial,87,Active,Property
+NPG-1071,Dallas Residential Property 1071,Dallas,TX,South Central,Commercial,209,Active,Property
+NPG-1072,Savannah Residential Property 1072,Savannah,GA,Southeast,Mixed Use,151,Active,Property
+NPG-1073,Boston Residential Property 1073,Boston,MA,Northeast,Commercial,98,Active,Property
+NPG-1074,Richmond Residential Property 1074,Richmond,VA,Atlantic,Multifamily,164,Active,Property
+NPG-1075,Cleveland Residential Property 1075,Cleveland,OH,Midwest,Multifamily,235,Active,Property
+NPG-1076,Raleigh Residential Property 1076,Raleigh,NC,Atlantic,Commercial,316,Active,Property
+NPG-1077,San Diego Residential Property 1077,San Diego,CA,West,Mixed Use,231,Active,Property
+NPG-1078,Albany Residential Property 1078,Albany,NY,Northeast,Multifamily,191,Active,Property
+NPG-1079,Jacksonville Residential Property 1079,Jacksonville,FL,Southeast,Multifamily,82,Active,Property
+NPG-1080,Denver Residential Property 1080,Denver,CO,Mountain,Multifamily,73,Active,Property
+NPG-1081,Columbus Residential Property 1081,Columbus,OH,Midwest,Multifamily,257,Active,Property
+NPG-1082,Provo Residential Property 1082,Provo,UT,Mountain,Multifamily,76,Active,Property
+NPG-1083,Los Angeles Residential Property 1083,Los Angeles,CA,West,Multifamily,209,Active,Property
+NPG-1084,Portland Residential Property 1084,Portland,OR,West,Multifamily,67,Active,Property
+NPG-1085,Oklahoma City Residential Property 1085,Oklahoma City,OK,South Central,Multifamily,334,Active,Property
+NPG-1086,Tulsa Residential Property 1086,Tulsa,OK,South Central,Mixed Use,238,Active,Property
+NPG-1087,Springfield Residential Property 1087,Springfield,IL,Midwest,Commercial,261,Active,Property
+NPG-1088,Los Angeles Residential Property 1088,Los Angeles,CA,West,Multifamily,100,Active,Property
+NPG-1089,Chicago Residential Property 1089,Chicago,IL,Midwest,Multifamily,339,Active,Property
+NPG-1090,Detroit Residential Property 1090,Detroit,MI,Midwest,Multifamily,223,Active,Property
+NPG-1091,New Orleans Residential Property 1091,New Orleans,LA,Gulf,Multifamily,350,Active,Property
+NPG-1092,New Orleans Residential Property 1092,New Orleans,LA,Gulf,Mixed Use,235,Active,Property
+NPG-1093,Columbus Residential Property 1093,Columbus,OH,Midwest,Multifamily,282,Active,Property
+NPG-1094,Boston Residential Property 1094,Boston,MA,Northeast,Mixed Use,109,Active,Property
+NPG-1095,Worcester Residential Property 1095,Worcester,MA,Northeast,Commercial,113,Active,Property
+NPG-1096,Cleveland Residential Property 1096,Cleveland,OH,Midwest,Multifamily,45,Active,Property
+NPG-1097,Las Vegas Residential Property 1097,Las Vegas,NV,Mountain,Mixed Use,42,Active,Property
+NPG-1098,Boston Residential Property 1098,Boston,MA,Northeast,Multifamily,196,Active,Property
+NPG-1099,Rochester Residential Property 1099,Rochester,MN,Upper Midwest,Mixed Use,148,Active,Property
+NPG-1100,Chicago Residential Property 1100,Chicago,IL,Midwest,Multifamily,122,Active,Property
+NPG-1101,Houston Residential Property 1101,Houston,TX,South Central,Multifamily,169,Active,Property
+NPG-1102,Las Vegas Residential Property 1102,Las Vegas,NV,Mountain,Multifamily,330,Active,Property
+NPG-1103,St. Louis Residential Property 1103,St. Louis,MO,Upper Midwest,Multifamily,321,Active,Property
+NPG-1104,Baton Rouge Residential Property 1104,Baton Rouge,LA,Gulf,Multifamily,168,Active,Property
+NPG-1105,Provo Residential Property 1105,Provo,UT,Mountain,Commercial,209,Active,Property
+NPG-1106,Phoenix Residential Property 1106,Phoenix,AZ,Mountain,Commercial,91,Active,Property
+NPG-1107,Philadelphia Residential Property 1107,Philadelphia,PA,Mid Atlantic,Commercial,139,Active,Property
+NPG-1108,Buffalo Residential Property 1108,Buffalo,NY,Northeast,Commercial,208,Active,Property
+NPG-1109,Detroit Residential Property 1109,Detroit,MI,Midwest,Commercial,329,Active,Property
+NPG-1110,Tampa Residential Property 1110,Tampa,FL,Southeast,Multifamily,126,Active,Property
+NPG-1111,Orlando Residential Property 1111,Orlando,FL,Southeast,Mixed Use,153,Active,Property
+NPG-1112,Tulsa Residential Property 1112,Tulsa,OK,South Central,Commercial,108,Active,Property
+NPG-1113,Buffalo Residential Property 1113,Buffalo,NY,Northeast,Commercial,268,Active,Property
+NPG-1114,St. Louis Residential Property 1114,St. Louis,MO,Upper Midwest,Multifamily,289,Active,Property
+NPG-1115,Denver Residential Property 1115,Denver,CO,Mountain,Multifamily,183,Active,Property
+NPG-1116,Boston Residential Property 1116,Boston,MA,Northeast,Multifamily,174,Active,Property
+NPG-1117,Minneapolis Residential Property 1117,Minneapolis,MN,Upper Midwest,Multifamily,49,Active,Property
+NPG-1118,New Haven Residential Property 1118,New Haven,CT,Northeast,Multifamily,342,Active,Property
+NPG-1119,Tacoma Residential Property 1119,Tacoma,WA,West,Mixed Use,318,Active,Property
+NPG-1120,Chicago Residential Property 1120,Chicago,IL,Midwest,Mixed Use,227,Active,Property
+NPG-1121,Houston Residential Property 1121,Houston,TX,South Central,Multifamily,188,Active,Property
+NPG-1122,Richmond Residential Property 1122,Richmond,VA,Atlantic,Commercial,243,Active,Property
+NPG-1123,Newark Residential Property 1123,Newark,NJ,Northeast,Multifamily,162,Active,Property
+NPG-1124,Kansas City Residential Property 1124,Kansas City,MO,Upper Midwest,Multifamily,268,Active,Property
+NPG-1125,Denver Residential Property 1125,Denver,CO,Mountain,Commercial,287,Active,Property
+NPG-1126,Seattle Residential Property 1126,Seattle,WA,West,Multifamily,289,Active,Property
+NPG-1127,Salem Residential Property 1127,Salem,OR,West,Multifamily,229,Active,Property
+NPG-1128,Seattle Residential Property 1128,Seattle,WA,West,Commercial,305,Active,Property
+NPG-1129,Raleigh Residential Property 1129,Raleigh,NC,Atlantic,Multifamily,272,Active,Property
+NPG-1130,Tacoma Residential Property 1130,Tacoma,WA,West,Commercial,92,Active,Property
+NPG-1131,Rochester Residential Property 1131,Rochester,MN,Upper Midwest,Multifamily,336,Active,Property
+NPG-1132,Raleigh Residential Property 1132,Raleigh,NC,Atlantic,Multifamily,227,Active,Property
+NPG-1133,Trenton Residential Property 1133,Trenton,NJ,Northeast,Multifamily,232,Active,Property
+NPG-1134,Trenton Residential Property 1134,Trenton,NJ,Northeast,Commercial,220,Active,Property
+NPG-1135,Buffalo Residential Property 1135,Buffalo,NY,Northeast,Multifamily,349,Active,Property
+NPG-1136,Newark Residential Property 1136,Newark,NJ,Northeast,Multifamily,265,Active,Property
+NPG-1137,Dallas Residential Property 1137,Dallas,TX,South Central,Commercial,303,Active,Property
+NPG-1138,Salt Lake City Residential Property 1138,Salt Lake City,UT,Mountain,Multifamily,135,Active,Property
+NPG-1139,Atlanta Residential Property 1139,Atlanta,GA,Southeast,Mixed Use,157,Active,Property
+NPG-1140,Jacksonville Residential Property 1140,Jacksonville,FL,Southeast,Mixed Use,98,Active,Property
+NPG-1141,Cleveland Residential Property 1141,Cleveland,OH,Midwest,Multifamily,285,Active,Property
+NPG-1142,Hartford Residential Property 1142,Hartford,CT,Northeast,Multifamily,250,Active,Property
+NPG-1143,Dallas Residential Property 1143,Dallas,TX,South Central,Multifamily,105,Active,Property
+NPG-1144,Phoenix Residential Property 1144,Phoenix,AZ,Mountain,Multifamily,333,Active,Property
+NPG-1145,Seattle Residential Property 1145,Seattle,WA,West,Multifamily,172,Active,Property
+NPG-1146,Trenton Residential Property 1146,Trenton,NJ,Northeast,Multifamily,346,Active,Property
+NPG-1147,Rochester Residential Property 1147,Rochester,MN,Upper Midwest,Multifamily,83,Active,Property
+NPG-1148,Norfolk Residential Property 1148,Norfolk,VA,Atlantic,Multifamily,286,Active,Property
+NPG-1149,Austin Residential Property 1149,Austin,TX,South Central,Multifamily,347,Active,Property
+NPG-1150,Hartford Residential Property 1150,Hartford,CT,Northeast,Commercial,301,Active,Property
+NPG-1151,Colorado Springs Residential Property 1151,Colorado Springs,CO,Mountain,Multifamily,272,Active,Property
+NPG-1152,Austin Residential Property 1152,Austin,TX,South Central,Multifamily,237,Active,Property
+NPG-1153,Las Vegas Residential Property 1153,Las Vegas,NV,Mountain,Mixed Use,143,Active,Property
+NPG-1154,Phoenix Residential Property 1154,Phoenix,AZ,Mountain,Mixed Use,130,Active,Property
+NPG-1155,Philadelphia Residential Property 1155,Philadelphia,PA,Mid Atlantic,Multifamily,312,Active,Property
+NPG-1156,Salem Residential Property 1156,Salem,OR,West,Multifamily,106,Active,Property
+NPG-1157,St. Louis Residential Property 1157,St. Louis,MO,Upper Midwest,Mixed Use,307,Active,Property
+NPG-1158,Atlanta Residential Property 1158,Atlanta,GA,Southeast,Mixed Use,311,Active,Property
+NPG-1159,Austin Residential Property 1159,Austin,TX,South Central,Commercial,235,Active,Property
+NPG-1160,Hartford Residential Property 1160,Hartford,CT,Northeast,Multifamily,257,Active,Property
+NPG-1161,Tulsa Residential Property 1161,Tulsa,OK,South Central,Multifamily,159,Active,Property
+NPG-1162,New Orleans Residential Property 1162,New Orleans,LA,Gulf,Multifamily,171,Active,Property
+NPG-1163,San Diego Residential Property 1163,San Diego,CA,West,Multifamily,43,Active,Property
+NPG-1164,Newark Residential Property 1164,Newark,NJ,Northeast,Multifamily,232,Active,Property
+NPG-1165,Grand Rapids Residential Property 1165,Grand Rapids,MI,Midwest,Commercial,249,Active,Property
+NPG-1166,Las Vegas Residential Property 1166,Las Vegas,NV,Mountain,Commercial,258,Active,Property
+NPG-1167,Tulsa Residential Property 1167,Tulsa,OK,South Central,Commercial,329,Active,Property
+NPG-1168,Pittsburgh Residential Property 1168,Pittsburgh,PA,Mid Atlantic,Multifamily,243,Active,Property
+NPG-1169,Charleston Residential Property 1169,Charleston,SC,Atlantic,Commercial,131,Active,Property
+NPG-1170,Worcester Residential Property 1170,Worcester,MA,Northeast,Commercial,169,Active,Property
+NPG-1171,New Haven Residential Property 1171,New Haven,CT,Northeast,Multifamily,243,Active,Property
+NPG-1172,Columbus Residential Property 1172,Columbus,OH,Midwest,Mixed Use,157,Active,Property
+NPG-1173,Detroit Residential Property 1173,Detroit,MI,Midwest,Multifamily,91,Active,Property
+NPG-1174,Trenton Residential Property 1174,Trenton,NJ,Northeast,Multifamily,213,Active,Property
+NPG-1175,Colorado Springs Residential Property 1175,Colorado Springs,CO,Mountain,Multifamily,42,Active,Property
+NPG-1176,Tucson Residential Property 1176,Tucson,AZ,Mountain,Mixed Use,347,Active,Property
+NPG-1177,Portland Residential Property 1177,Portland,OR,West,Multifamily,174,Active,Property
+NPG-1178,Atlanta Residential Property 1178,Atlanta,GA,Southeast,Mixed Use,59,Active,Property
+NPG-1179,Raleigh Residential Property 1179,Raleigh,NC,Atlantic,Multifamily,345,Active,Property
+NPG-1180,Kansas City Residential Property 1180,Kansas City,MO,Upper Midwest,Mixed Use,293,Active,Property
+NPG-1181,Sacramento Residential Property 1181,Sacramento,CA,West,Commercial,305,Active,Property
+NPG-1182,Salt Lake City Residential Property 1182,Salt Lake City,UT,Mountain,Multifamily,346,Active,Property
+NPG-1183,Philadelphia Residential Property 1183,Philadelphia,PA,Mid Atlantic,Commercial,58,Active,Property
+NPG-1184,Houston Residential Property 1184,Houston,TX,South Central,Multifamily,40,Active,Property
+NPG-1185,Salem Residential Property 1185,Salem,OR,West,Commercial,244,Active,Property
+NPG-1186,Cleveland Residential Property 1186,Cleveland,OH,Midwest,Multifamily,247,Active,Property
+NPG-1187,Newark Residential Property 1187,Newark,NJ,Northeast,Multifamily,75,Active,Property
+NPG-1188,Worcester Residential Property 1188,Worcester,MA,Northeast,Commercial,326,Active,Property
+NPG-1189,Savannah Residential Property 1189,Savannah,GA,Southeast,Multifamily,155,Active,Property
+NPG-1190,Norfolk Residential Property 1190,Norfolk,VA,Atlantic,Multifamily,334,Active,Property
+NPG-1191,Oklahoma City Residential Property 1191,Oklahoma City,OK,South Central,Multifamily,248,Active,Property
+NPG-1192,Boston Residential Property 1192,Boston,MA,Northeast,Commercial,297,Active,Property
+NPG-1193,Orlando Residential Property 1193,Orlando,FL,Southeast,Commercial,302,Active,Property
+NPG-1194,Worcester Residential Property 1194,Worcester,MA,Northeast,Mixed Use,266,Active,Property
+NPG-1195,New Haven Residential Property 1195,New Haven,CT,Northeast,Commercial,164,Active,Property
+NPG-1196,St. Louis Residential Property 1196,St. Louis,MO,Upper Midwest,Multifamily,275,Active,Property
+NPG-1197,Albany Residential Property 1197,Albany,NY,Northeast,Multifamily,172,Active,Property
+NPG-1198,Charlotte Residential Property 1198,Charlotte,NC,Atlantic,Commercial,157,Active,Property
+NPG-1199,Charleston Residential Property 1199,Charleston,SC,Atlantic,Multifamily,304,Active,Property
+NPG-1200,Grand Rapids Residential Property 1200,Grand Rapids,MI,Midwest,Commercial,167,Active,Property
