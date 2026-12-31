@@ -1,0 +1,163 @@
+{
+  "info": {
+    "name": "NPG - Simulated payroll API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base",
+      "value": "http://localhost:8000"
+    }
+  ],
+  "item": [
+    {
+      "name": "1 Is the API running?",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"API is running\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base}}/health",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "health"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "2 Send Jordan's transfer",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const r = pm.response.json();",
+              "pm.test(\"Answer names the same transaction\", () => pm.expect(r.transactionId).to.eql(\"TRF-00501\"));",
+              "pm.test(\"Accepted by payroll (fails until the job mapping is fixed)\", () => pm.expect(r.status).to.eql(\"Success\"));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base}}/api/v1/employee-changes",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "employee-changes"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"transactionId\": \"TRF-00501\",\n  \"employeeId\": \"E01024\",\n  \"changeType\": \"Transfer and Promotion\",\n  \"effectiveDate\": \"2026-12-30\",\n  \"assignment\": {\n    \"propertyId\": \"NPG-0872\",\n    \"jobId\": \"JOB-012\",\n    \"workState\": \"FL\"\n  },\n  \"compensation\": {\n    \"annualSalary\": 58000,\n    \"currency\": \"USD\"\n  }\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "3 What does payroll have for Jordan?",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Payroll shows Tampa (fails until request 2 succeeds)\", () => pm.expect(pm.response.json().propertyId).to.eql(\"NPG-0872\"));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base}}/api/v1/employees/E01024",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "employees",
+            "E01024"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "4 Missing property is refused",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Bad request is refused\", () => pm.response.to.have.status(400));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base}}/api/v1/employee-changes",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "employee-changes"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"transactionId\": \"TRF-99999\",\n  \"employeeId\": \"E01024\",\n  \"changeType\": \"Transfer and Promotion\",\n  \"effectiveDate\": \"2026-12-30\",\n  \"assignment\": {\n    \"jobId\": \"JOB-012\",\n    \"workState\": \"FL\"\n  },\n  \"compensation\": {\n    \"annualSalary\": 58000,\n    \"currency\": \"USD\"\n  }\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    }
+  ]
+}

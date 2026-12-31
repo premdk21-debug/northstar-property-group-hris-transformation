@@ -1,0 +1,15 @@
+{
+  "transactionId": "TRF-00501",
+  "employeeId": "E01024",
+  "changeType": "Transfer and Promotion",
+  "effectiveDate": "2026-12-30",
+  "assignment": {
+    "propertyId": "NPG-0872",
+    "jobId": "JOB-012",
+    "workState": "FL"
+  },
+  "compensation": {
+    "annualSalary": 58000,
+    "currency": "USD"
+  }
+}
